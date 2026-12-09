@@ -7,10 +7,3 @@ env/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-
-# Локальные данные и результаты запусков
-data/raw/
-data/processed/
-results/runs/
-# Исходное расположение CSV в этом репозитории
-data/results/
