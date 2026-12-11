@@ -1,0 +1,19 @@
+{
+  "dataset": "uci",
+  "model": "lr",
+  "strategy": "reuse",
+  "split_id": 0,
+  "target_epsilon": 10.0,
+  "delta": 0.0,
+  "sigma_model": null,
+  "q_model": null,
+  "steps_model": null,
+  "sigma_cal": null,
+  "eps_model": 9.0,
+  "eps_cal": 1.0,
+  "verified_total_eps": 10.0,
+  "seed": 42,
+  "n_train": 24000,
+  "iterations": 42,
+  "diffprivlib_version": "0.6.6"
+}

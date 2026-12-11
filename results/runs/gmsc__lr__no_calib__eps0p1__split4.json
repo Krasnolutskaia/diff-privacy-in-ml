@@ -1,0 +1,19 @@
+{
+  "dataset": "gmsc",
+  "model": "lr",
+  "strategy": "no_calib",
+  "split_id": 4,
+  "target_epsilon": 0.1,
+  "delta": 0.0,
+  "sigma_model": null,
+  "q_model": null,
+  "steps_model": null,
+  "sigma_cal": null,
+  "eps_model": 0.1,
+  "eps_cal": 0.0,
+  "verified_total_eps": 0.1,
+  "seed": 46,
+  "n_train": 120000,
+  "iterations": 22,
+  "diffprivlib_version": "0.6.6"
+}

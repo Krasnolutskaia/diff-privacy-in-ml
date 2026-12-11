@@ -1,0 +1,19 @@
+{
+  "dataset": "gmsc",
+  "model": "lr",
+  "strategy": "reuse",
+  "split_id": 4,
+  "target_epsilon": 1.0,
+  "delta": 0.0,
+  "sigma_model": null,
+  "q_model": null,
+  "steps_model": null,
+  "sigma_cal": null,
+  "eps_model": 0.9,
+  "eps_cal": 0.1,
+  "verified_total_eps": 1.0,
+  "seed": 46,
+  "n_train": 120000,
+  "iterations": 29,
+  "diffprivlib_version": "0.6.6"
+}

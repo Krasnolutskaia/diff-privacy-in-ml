@@ -1,10 +1,10 @@
 # Python 3.10 or 3.11
-numpy==1.26.4
+numpy==2.0.2
 pandas==2.2.2
 pyarrow==16.1.0
 scipy==1.13.1
 scikit-learn==1.5.1
-diffprivlib==0.6.5
-torch==2.3.1
-opacus==1.5.2
+diffprivlib==0.6.6
+torch==2.5.1
+opacus==1.5.4
 matplotlib==3.9.0
