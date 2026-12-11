@@ -49,6 +49,10 @@ STRATEGIES = ("no_calib", "separate_split", "reuse")
 EPOCHS, LR = 10, 1e-3
 BATCH = {"gmsc": 512, "uci": 256}
 FROZEN_COMMON = "c0ba0f37398345546ba68e673a0f5208e05cce610ed6c6e3d521e6e2e521c657"
+PRIVACY_NOTE = ("Research-only NONPRIVATE release: reproducible public seeds, full-data predictions, "
+                "test diagnostics and individual gradient statistics are published. PRV budgets "
+                "describe each underlying randomized training/calibration mechanism with hidden "
+                "randomness, not the published artifacts or their joint release. secure_mode=False.")
 torch.set_num_threads(2)
 # Match the original FP32 arithmetic; batched models never share parameters.
 torch.backends.cuda.matmul.allow_tf32 = False
@@ -382,7 +386,7 @@ def bootstrap():
         fixed_sampler="Poisson q=B/n; CPU generator SPLIT_SEEDS[split]+10000",
         noise_seeds="SHA256(dataset|strategy|epsilon|split|repeat), first 8 bytes little endian mod (2**63-1)",
         repeat_0="Original models reused, mixed CPU/CUDA default RNG; explicit noise generator in repeats 1..9",
-        privacy="Budgets apply separately to a single training/calibration pipeline, NOT jointly to the entire study. Full-data predictions, test diagnostics and gradient statistics on public research data are NONPRIVATE releases.",
+        privacy=PRIVACY_NOTE,
         common_sha256=FROZEN_COMMON, python=platform.python_version(), torch=torch.__version__,
         packages={name: version(name) for name in ("numpy", "pandas", "pyarrow", "scipy", "scikit-learn", "torch", "opacus", "matplotlib")},
         device="cuda" if torch.cuda.is_available() else "cpu",
@@ -776,7 +780,7 @@ def make_report():
 
 Новые вычисления выполнены в том же фактическом MLP-окружении, а не путём замены зависимостей по обновлённому requirements.txt: Python {env['python']}, torch {env['torch']}, Opacus {version('opacus')}, NumPy {version('numpy')}. Полный состав и хеши данных находятся в `protocol.json`. Исходные модели включают 94 CUDA- и 6 CPU-запусков; чувствительность к исключению repeat_id=0 вынесена в `sensitivity_excluding_original.csv` и `original_vs_new.csv`.
 
-Гарантия (ε,δ) относится к одному заранее заданному конвейеру обучения и калибровки. Она не является общей гарантией публикации всех 900 моделей. Индивидуальные градиентные статистики, полные прогнозы на исследовательских данных и тестовые метрики здесь не объявляются приватными. Диагностика градиентов явно маркирована **NONPRIVATE** и предназначена для открытых исследовательских данных.
+Указанные бюджеты (ε,δ) характеризуют каждый базовый рандомизированный конвейер обучения и калибровки при скрытой случайности. Для воспроизводимости здесь используются и публикуются фиксированные seeds, включая генераторы шума, и `secure_mode=False`; [Opacus относит такой режим к экспериментированию](https://opacus.ai/api/privacy_engine.html). Публикуемый исследовательский набор артефактов **NONPRIVATE**: бюджет не является гарантией для раскрытых seeds вместе с прогнозами, градиентными статистиками и тестовыми метриками либо для совместной публикации всех моделей. Это экспериментальная оценка поведения DP-механизма на открытых данных. Индивидуальные градиентные статистики отдельно маркированы **NONPRIVATE**.
 
 ## Сдвиг логитов и его устойчивость
 
