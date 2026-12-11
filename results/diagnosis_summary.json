@@ -19,6 +19,26 @@
         "mean_intercept_b": -2.2163136550889107,
         "trigger_2param": true
       }
+    },
+    "lr": {
+      "0p1": {
+        "target_epsilon": 0.1,
+        "mean_slope_a": 0.9631806562639735,
+        "mean_intercept_b": -0.4316652574224208,
+        "trigger_2param": false
+      },
+      "1p0": {
+        "target_epsilon": 1.0,
+        "mean_slope_a": 1.0230945790078858,
+        "mean_intercept_b": 0.029982360990328027,
+        "trigger_2param": false
+      },
+      "10p0": {
+        "target_epsilon": 10.0,
+        "mean_slope_a": 0.9953057232077004,
+        "mean_intercept_b": -0.010637402748453867,
+        "trigger_2param": false
+      }
     }
   },
   "uci": {
@@ -40,6 +60,26 @@
         "mean_slope_a": 0.7583107950362287,
         "mean_intercept_b": -1.719229107558398,
         "trigger_2param": true
+      }
+    },
+    "lr": {
+      "0p1": {
+        "target_epsilon": 0.1,
+        "mean_slope_a": 0.3387089282921899,
+        "mean_intercept_b": -2.334366557454659,
+        "trigger_2param": true
+      },
+      "1p0": {
+        "target_epsilon": 1.0,
+        "mean_slope_a": 1.148203263122482,
+        "mean_intercept_b": -0.20992706386803972,
+        "trigger_2param": false
+      },
+      "10p0": {
+        "target_epsilon": 10.0,
+        "mean_slope_a": 0.9967625963583598,
+        "mean_intercept_b": -0.0042350329604342,
+        "trigger_2param": false
       }
     }
   }
