@@ -1,0 +1,9 @@
+{
+  "stock_calibrator_exact_match": true,
+  "empty_batches_in_synthetic_test": true,
+  "counter_ties_test": true,
+  "selection_seeds": 48000,
+  "distinct_noise_streams": 12000,
+  "distinct_cpu_rng_seed_words": 24000,
+  "common_unchanged": true
+}

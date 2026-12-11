@@ -1,0 +1,27 @@
+{
+  "signature": "6354a9a5955a54c797023781e66517be19b0a69adf633af544ab32930f7683a2",
+  "source_hashes": {
+    "json": "8c84792147f6443940dd085a70eec4a5ed6cbd0f6f06c35a626f673740c1ef88",
+    "parquet": "c83cfba088168bb5d2e0ef8e0ca35fcb0c5e693eed8b4ee3294425162150e010"
+  },
+  "source_run_id": "gmsc__mlp__separate_split__eps1p0__split0",
+  "model_repeat": 7,
+  "rows": 123,
+  "calibration_fits": 20,
+  "calibration_history": [
+    [
+      1.90155029296875,
+      0.05,
+      50
+    ]
+  ],
+  "budget": {
+    "eps_model": 0.9998357472115523,
+    "calibration_epsilon": 0.9998359340956868,
+    "eps_bound": 0.9998359340956868,
+    "direct_epsilon": 1.0,
+    "sigma_cal": 1.90155029296875,
+    "delta": 1e-06
+  },
+  "privacy_status": "NONPRIVATE reproducible research artifacts"
+}

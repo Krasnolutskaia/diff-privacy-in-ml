@@ -1,0 +1,15 @@
+{
+  "source_models": 900,
+  "calibrated_models": 600,
+  "calibrator_fits": 12000,
+  "trials": 74700,
+  "source_splits_and_labels_checked": true,
+  "test_excluded_from_calibration": true,
+  "all_decisions_independently_recomputed": true,
+  "selection_seeds": 48000,
+  "noise_seeds": 12000,
+  "actual_calibration_steps": 50,
+  "all_alternative_budget_bounds_passed": true,
+  "common_unchanged": true,
+  "computation_hash": "cd34e25336255c3ef7d3719f983d06274c6af86d58697e2509a5854117912703"
+}

@@ -1,0 +1,21 @@
+{
+  "signature": "2fb20300da0853ef5d55be9af106e6962cb9a26f8e1bf7a73db485f123aa52ce",
+  "source_hashes": {
+    "json": "d49b43193e9bf3321d52e04e28923b34e00821352a1753c15691119604a66335",
+    "parquet": "67fdd9d500a74a89ac03b7d0833c6c699f43bee3bc971fdcfb607657e15d3645"
+  },
+  "source_run_id": "gmsc__mlp__no_calib__eps10p0__split1",
+  "model_repeat": 4,
+  "rows": 3,
+  "calibration_fits": 0,
+  "calibration_history": null,
+  "budget": {
+    "eps_model": 9.999628716225173,
+    "calibration_epsilon": 0.0,
+    "eps_bound": 9.999628716225173,
+    "direct_epsilon": 10.0,
+    "sigma_cal": null,
+    "delta": 1e-06
+  },
+  "privacy_status": "NONPRIVATE reproducible research artifacts"
+}

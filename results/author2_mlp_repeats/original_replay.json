@@ -1,0 +1,7 @@
+{
+  "rows": 7470,
+  "equal_costs": 7469,
+  "different_costs": 1,
+  "max_threshold_difference": 9.562481166902614e-07,
+  "note": "Current environment may produce tiny FP32 differences from the original calibration environment. All old and new decisions were independently audited on the same saved test logits."
+}

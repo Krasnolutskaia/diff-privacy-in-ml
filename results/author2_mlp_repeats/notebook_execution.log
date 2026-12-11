@@ -1,0 +1,35 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 2 COMPLETED
+CELL 2: Frozen common.py: c0ba0f37398345546ba68e673a0f5208e05cce610ed6c6e3d521e6e2e521c657
+Computation signature: cd34e25336255c3ef7d3719f983d06274c6af86d58697e2509a5854117912703
+CELL 4: SELF TEST PASSED: stock calibration, empty batches, ties, 60,000 distinct streams
+CELL 4 COMPLETED
+CELL 4: Pending 0 / 900 source models
+CELL 4: All 900 source-model evaluations are present.
+CELL 6: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CELL 6: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CELL 6: VALIDATED 50/900 source models and their economic decisions
+CELL 6: VALIDATED 100/900 source models and their economic decisions
+CELL 6: VALIDATED 150/900 source models and their economic decisions
+CELL 6: VALIDATED 200/900 source models and their economic decisions
+CELL 6: VALIDATED 250/900 source models and their economic decisions
+CELL 6: VALIDATED 300/900 source models and their economic decisions
+CELL 6: VALIDATED 350/900 source models and their economic decisions
+CELL 6: VALIDATED 400/900 source models and their economic decisions
+CELL 6: VALIDATED 450/900 source models and their economic decisions
+CELL 6: VALIDATED 500/900 source models and their economic decisions
+CELL 6: VALIDATED 550/900 source models and their economic decisions
+CELL 6: VALIDATED 600/900 source models and their economic decisions
+CELL 6: VALIDATED 650/900 source models and their economic decisions
+CELL 6: VALIDATED 700/900 source models and their economic decisions
+CELL 6: VALIDATED 750/900 source models and their economic decisions
+CELL 6: VALIDATED 800/900 source models and their economic decisions
+CELL 6: VALIDATED 850/900 source models and their economic decisions
+CELL 6: VALIDATED 900/900 source models and their economic decisions
+CELL 6: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\author2_mlp_repeats.py:418: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  df = pd.concat(blocks, ignore_index=True)
+CELL 6 COMPLETED
+CELL 7 COMPLETED
+NOTEBOOK EXECUTED SUCCESSFULLY; ALL CHECKS PASSED
