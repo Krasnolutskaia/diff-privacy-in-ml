@@ -1,0 +1,31 @@
+{
+  "model": "mlp",
+  "python": "3.11.15",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "pyarrow": "16.1.0",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "diffprivlib": "0.6.5",
+    "torch": "2.3.1+cu121",
+    "opacus": "1.5.2",
+    "matplotlib": "3.9.0"
+  },
+  "torch_runtime_variants_used": {
+    "cpu": "2.3.1+cpu",
+    "cuda": "2.3.1+cu121"
+  },
+  "main_runs_by_device": {
+    "cpu": 6,
+    "cuda": 94
+  },
+  "common_sha256": "c0ba0f37398345546ba68e673a0f5208e05cce610ed6c6e3d521e6e2e521c657",
+  "processed_data_sha256": {
+    "gmsc_features.parquet": "32ecad89226c3a6c8d912e804c4a737fdbcb84c92141ac98b5c8bb9d69e12af4",
+    "gmsc_splits.parquet": "bdd505086061cc599ea2932656f47583f923c84c65c4e8588f7194da74464fb3",
+    "uci_features.parquet": "db156cdc92994b6c4a14450c4b41300698834b7f3d2b53c196306518cb5d4d4d",
+    "uci_splits.parquet": "07e356f0c241103b30de7cb883ce636a5c3a001140af54fd17270b498c6d22dc"
+  },
+  "description": "Actual environment used for the completed MLP experiments. The shared requirements.txt was subsequently updated in the Author 2 commit."
+}

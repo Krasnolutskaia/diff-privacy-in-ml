@@ -1,0 +1,1789 @@
+Device: cpu; torch=2.3.1+cpu; CPU threads=2
+gmsc: X=(150000, 12), dtype=float32, splits=5
+uci: X=(30000, 28), dtype=float32, splits=5
+PHASE 1: smoke check, split_id=0
+TRAIN gmsc__mlp__no_calib__epsNP__split0, n_train=120000, sigma=None
+  epoch 1/10, steps=234, seconds=1.1
+  epoch 2/10, steps=468, seconds=2.1
+  epoch 3/10, steps=702, seconds=3.0
+  epoch 4/10, steps=936, seconds=3.9
+  epoch 5/10, steps=1170, seconds=4.8
+  epoch 6/10, steps=1404, seconds=5.8
+  epoch 7/10, steps=1638, seconds=6.8
+  epoch 8/10, steps=1872, seconds=7.8
+  epoch 9/10, steps=2106, seconds=8.6
+  epoch 10/10, steps=2340, seconds=9.5
+SAVED gmsc__mlp__no_calib__epsNP__split0, verified_total_eps=None, seconds=13.4
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__no_calib__eps0p1__split0, n_train=120000, sigma=8.348388671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.2
+  epoch 3/10, steps=702, seconds=6.4
+  epoch 4/10, steps=936, seconds=8.3
+  epoch 5/10, steps=1170, seconds=9.6
+  epoch 6/10, steps=1404, seconds=11.3
+  epoch 7/10, steps=1638, seconds=13.2
+  epoch 8/10, steps=1872, seconds=15.4
+  epoch 9/10, steps=2106, seconds=17.7
+  epoch 10/10, steps=2340, seconds=20.0
+SAVED gmsc__mlp__no_calib__eps0p1__split0, verified_total_eps=0.09989769732341253, seconds=20.2
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__separate_split__eps0p1__split0, n_train=108000, sigma=8.7847900390625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.7
+  epoch 2/10, steps=420, seconds=3.6
+  epoch 3/10, steps=630, seconds=5.7
+  epoch 4/10, steps=840, seconds=7.2
+  epoch 5/10, steps=1050, seconds=9.3
+  epoch 6/10, steps=1260, seconds=11.1
+  epoch 7/10, steps=1470, seconds=12.8
+  epoch 8/10, steps=1680, seconds=14.9
+  epoch 9/10, steps=1890, seconds=16.9
+  epoch 10/10, steps=2100, seconds=19.0
+SAVED gmsc__mlp__separate_split__eps0p1__split0, verified_total_eps=0.099896241027514, seconds=19.2
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__reuse__eps0p1__split0, n_train=120000, sigma=8.6065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=4.0
+  epoch 3/10, steps=702, seconds=5.9
+  epoch 4/10, steps=936, seconds=7.9
+  epoch 5/10, steps=1170, seconds=10.0
+  epoch 6/10, steps=1404, seconds=12.0
+  epoch 7/10, steps=1638, seconds=14.1
+  epoch 8/10, steps=1872, seconds=16.3
+  epoch 9/10, steps=2106, seconds=18.6
+  epoch 10/10, steps=2340, seconds=20.6
+SAVED gmsc__mlp__reuse__eps0p1__split0, verified_total_eps=0.09989354695201459, seconds=21.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__no_calib__eps1p0__split0, n_train=120000, sigma=1.1464691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.3
+  epoch 2/10, steps=468, seconds=4.6
+  epoch 3/10, steps=702, seconds=5.8
+  epoch 4/10, steps=936, seconds=7.7
+  epoch 5/10, steps=1170, seconds=9.8
+  epoch 6/10, steps=1404, seconds=11.8
+  epoch 7/10, steps=1638, seconds=13.8
+  epoch 8/10, steps=1872, seconds=15.7
+  epoch 9/10, steps=2106, seconds=17.6
+  epoch 10/10, steps=2340, seconds=19.9
+SAVED gmsc__mlp__no_calib__eps1p0__split0, verified_total_eps=0.999799402399952, seconds=20.1
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__separate_split__eps1p0__split0, n_train=108000, sigma=1.1872100830078125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=2.0
+  epoch 2/10, steps=420, seconds=4.1
+  epoch 3/10, steps=630, seconds=6.1
+  epoch 4/10, steps=840, seconds=8.2
+  epoch 5/10, steps=1050, seconds=10.3
+  epoch 6/10, steps=1260, seconds=12.2
+  epoch 7/10, steps=1470, seconds=14.2
+  epoch 8/10, steps=1680, seconds=16.3
+  epoch 9/10, steps=1890, seconds=18.2
+  epoch 10/10, steps=2100, seconds=19.9
+SAVED gmsc__mlp__separate_split__eps1p0__split0, verified_total_eps=0.9998359340956868, seconds=20.1
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+Device: cuda; torch=2.3.1+cu121; CPU threads=2
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU; CUDA runtime: 12.1
+gmsc: X=(150000, 12), dtype=float32, splits=5
+uci: X=(30000, 28), dtype=float32, splits=5
+PHASE 1: smoke check, split_id=0
+SKIP gmsc__mlp__no_calib__epsNP__split0
+SKIP gmsc__mlp__no_calib__eps0p1__split0
+SKIP gmsc__mlp__separate_split__eps0p1__split0
+SKIP gmsc__mlp__reuse__eps0p1__split0
+SKIP gmsc__mlp__no_calib__eps1p0__split0
+SKIP gmsc__mlp__separate_split__eps1p0__split0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__reuse__eps1p0__split0, n_train=120000, sigma=1.1811065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.6
+  epoch 2/10, steps=468, seconds=4.8
+  epoch 3/10, steps=702, seconds=7.1
+  epoch 4/10, steps=936, seconds=9.3
+  epoch 5/10, steps=1170, seconds=11.4
+  epoch 6/10, steps=1404, seconds=13.4
+  epoch 7/10, steps=1638, seconds=15.6
+  epoch 8/10, steps=1872, seconds=17.8
+  epoch 9/10, steps=2106, seconds=19.8
+  epoch 10/10, steps=2340, seconds=21.9
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__reuse__eps1p0__split0, verified_total_eps=0.9998747377076593, seconds=26.3
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__no_calib__eps10p0__split0, n_train=120000, sigma=0.5152130126953125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=4.4
+  epoch 3/10, steps=702, seconds=6.6
+  epoch 4/10, steps=936, seconds=8.9
+  epoch 5/10, steps=1170, seconds=11.1
+  epoch 6/10, steps=1404, seconds=13.3
+  epoch 7/10, steps=1638, seconds=15.3
+  epoch 8/10, steps=1872, seconds=17.6
+  epoch 9/10, steps=2106, seconds=19.8
+  epoch 10/10, steps=2340, seconds=21.8
+SAVED gmsc__mlp__no_calib__eps10p0__split0, verified_total_eps=9.999628716225173, seconds=23.3
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__separate_split__eps10p0__split0, n_train=108000, sigma=0.5214691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=2.1
+  epoch 2/10, steps=420, seconds=4.0
+  epoch 3/10, steps=630, seconds=5.8
+  epoch 4/10, steps=840, seconds=7.7
+  epoch 5/10, steps=1050, seconds=9.7
+  epoch 6/10, steps=1260, seconds=11.8
+  epoch 7/10, steps=1470, seconds=13.7
+  epoch 8/10, steps=1680, seconds=15.6
+  epoch 9/10, steps=1890, seconds=17.4
+  epoch 10/10, steps=2100, seconds=19.3
+SAVED gmsc__mlp__separate_split__eps10p0__split0, verified_total_eps=9.99975949501535, seconds=20.5
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__reuse__eps10p0__split0, n_train=120000, sigma=0.5191802978515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.0
+  epoch 2/10, steps=468, seconds=4.1
+  epoch 3/10, steps=702, seconds=6.1
+  epoch 4/10, steps=936, seconds=8.2
+  epoch 5/10, steps=1170, seconds=10.5
+  epoch 6/10, steps=1404, seconds=12.7
+  epoch 7/10, steps=1638, seconds=14.8
+  epoch 8/10, steps=1872, seconds=17.0
+  epoch 9/10, steps=2106, seconds=19.1
+  epoch 10/10, steps=2340, seconds=21.2
+SAVED gmsc__mlp__reuse__eps10p0__split0, verified_total_eps=9.999056666935667, seconds=25.4
+TRAIN uci__mlp__no_calib__epsNP__split0, n_train=24000, sigma=None
+  epoch 1/10, steps=93, seconds=0.3
+  epoch 2/10, steps=186, seconds=0.7
+  epoch 3/10, steps=279, seconds=1.0
+  epoch 4/10, steps=372, seconds=1.4
+  epoch 5/10, steps=465, seconds=1.7
+  epoch 6/10, steps=558, seconds=2.1
+  epoch 7/10, steps=651, seconds=2.4
+  epoch 8/10, steps=744, seconds=2.7
+  epoch 9/10, steps=837, seconds=3.0
+  epoch 10/10, steps=930, seconds=3.3
+SAVED uci__mlp__no_calib__epsNP__split0, verified_total_eps=None, seconds=3.3
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__no_calib__eps0p1__split0, n_train=24000, sigma=11.1004638671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.1
+  epoch 4/10, steps=372, seconds=2.8
+  epoch 5/10, steps=465, seconds=3.6
+  epoch 6/10, steps=558, seconds=4.3
+  epoch 7/10, steps=651, seconds=4.9
+  epoch 8/10, steps=744, seconds=5.7
+  epoch 9/10, steps=837, seconds=6.4
+  epoch 10/10, steps=930, seconds=7.1
+SAVED uci__mlp__no_calib__eps0p1__split0, verified_total_eps=0.09989858307921569, seconds=7.2
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__separate_split__eps0p1__split0, n_train=21600, sigma=11.7193603515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.8
+  epoch 2/10, steps=168, seconds=1.4
+  epoch 3/10, steps=252, seconds=2.1
+  epoch 4/10, steps=336, seconds=2.7
+  epoch 5/10, steps=420, seconds=3.5
+  epoch 6/10, steps=504, seconds=4.2
+  epoch 7/10, steps=588, seconds=4.9
+  epoch 8/10, steps=672, seconds=5.5
+  epoch 9/10, steps=756, seconds=6.2
+  epoch 10/10, steps=840, seconds=6.9
+SAVED uci__mlp__separate_split__eps0p1__split0, verified_total_eps=0.09989952368650037, seconds=7.1
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__reuse__eps0p1__split0, n_train=24000, sigma=11.474609375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.8
+  epoch 2/10, steps=186, seconds=1.6
+  epoch 3/10, steps=279, seconds=2.3
+  epoch 4/10, steps=372, seconds=3.0
+  epoch 5/10, steps=465, seconds=3.9
+  epoch 6/10, steps=558, seconds=4.6
+  epoch 7/10, steps=651, seconds=5.3
+  epoch 8/10, steps=744, seconds=6.0
+  epoch 9/10, steps=837, seconds=6.9
+  epoch 10/10, steps=930, seconds=7.6
+SAVED uci__mlp__reuse__eps0p1__split0, verified_total_eps=0.09989718867763514, seconds=7.9
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__no_calib__eps1p0__split0, n_train=24000, sigma=1.456451416015625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.8
+  epoch 2/10, steps=186, seconds=1.6
+  epoch 3/10, steps=279, seconds=2.5
+  epoch 4/10, steps=372, seconds=3.3
+  epoch 5/10, steps=465, seconds=4.0
+  epoch 6/10, steps=558, seconds=4.8
+  epoch 7/10, steps=651, seconds=5.6
+  epoch 8/10, steps=744, seconds=6.3
+  epoch 9/10, steps=837, seconds=7.1
+  epoch 10/10, steps=930, seconds=7.8
+SAVED uci__mlp__no_calib__eps1p0__split0, verified_total_eps=0.9998849451532749, seconds=7.9
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__separate_split__eps1p0__split0, n_train=21600, sigma=1.5203094482421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.7
+  epoch 2/10, steps=168, seconds=1.3
+  epoch 3/10, steps=252, seconds=2.0
+  epoch 4/10, steps=336, seconds=2.7
+  epoch 5/10, steps=420, seconds=3.4
+  epoch 6/10, steps=504, seconds=4.0
+  epoch 7/10, steps=588, seconds=4.7
+  epoch 8/10, steps=672, seconds=5.4
+  epoch 9/10, steps=756, seconds=6.1
+  epoch 10/10, steps=840, seconds=6.7
+SAVED uci__mlp__separate_split__eps1p0__split0, verified_total_eps=0.9998551505872533, seconds=7.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__reuse__eps1p0__split0, n_train=24000, sigma=1.511688232421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.8
+  epoch 2/10, steps=186, seconds=1.6
+  epoch 3/10, steps=279, seconds=2.5
+  epoch 4/10, steps=372, seconds=3.3
+  epoch 5/10, steps=465, seconds=4.0
+  epoch 6/10, steps=558, seconds=4.7
+  epoch 7/10, steps=651, seconds=5.4
+  epoch 8/10, steps=744, seconds=6.2
+  epoch 9/10, steps=837, seconds=6.9
+  epoch 10/10, steps=930, seconds=7.7
+SAVED uci__mlp__reuse__eps1p0__split0, verified_total_eps=0.9998790450962358, seconds=8.1
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__no_calib__eps10p0__split0, n_train=24000, sigma=0.551300048828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.8
+  epoch 2/10, steps=186, seconds=1.6
+  epoch 3/10, steps=279, seconds=2.5
+  epoch 4/10, steps=372, seconds=3.2
+  epoch 5/10, steps=465, seconds=4.0
+  epoch 6/10, steps=558, seconds=4.9
+  epoch 7/10, steps=651, seconds=5.6
+  epoch 8/10, steps=744, seconds=6.3
+  epoch 9/10, steps=837, seconds=7.2
+  epoch 10/10, steps=930, seconds=8.0
+SAVED uci__mlp__no_calib__eps10p0__split0, verified_total_eps=9.997734932223127, seconds=8.5
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__separate_split__eps10p0__split0, n_train=21600, sigma=0.5596923828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.7
+  epoch 2/10, steps=168, seconds=1.3
+  epoch 3/10, steps=252, seconds=2.0
+  epoch 4/10, steps=336, seconds=2.6
+  epoch 5/10, steps=420, seconds=3.4
+  epoch 6/10, steps=504, seconds=4.1
+  epoch 7/10, steps=588, seconds=4.7
+  epoch 8/10, steps=672, seconds=5.3
+  epoch 9/10, steps=756, seconds=5.9
+  epoch 10/10, steps=840, seconds=6.6
+SAVED uci__mlp__separate_split__eps10p0__split0, verified_total_eps=9.999145631854427, seconds=8.3
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__reuse__eps10p0__split0, n_train=24000, sigma=0.5568695068359375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.9
+  epoch 2/10, steps=186, seconds=1.7
+  epoch 3/10, steps=279, seconds=2.5
+  epoch 4/10, steps=372, seconds=3.2
+  epoch 5/10, steps=465, seconds=4.1
+  epoch 6/10, steps=558, seconds=4.8
+  epoch 7/10, steps=651, seconds=5.5
+  epoch 8/10, steps=744, seconds=6.1
+  epoch 9/10, steps=837, seconds=6.6
+  epoch 10/10, steps=930, seconds=7.1
+SAVED uci__mlp__reuse__eps10p0__split0, verified_total_eps=9.997809496448848, seconds=9.5
+{'trained': 14, 'skipped': 6}
+Split 0 passed for both datasets. PHASE 2: all five splits
+SKIP gmsc__mlp__no_calib__epsNP__split0
+SKIP gmsc__mlp__no_calib__eps0p1__split0
+SKIP gmsc__mlp__separate_split__eps0p1__split0
+SKIP gmsc__mlp__reuse__eps0p1__split0
+SKIP gmsc__mlp__no_calib__eps1p0__split0
+SKIP gmsc__mlp__separate_split__eps1p0__split0
+SKIP gmsc__mlp__reuse__eps1p0__split0
+SKIP gmsc__mlp__no_calib__eps10p0__split0
+SKIP gmsc__mlp__separate_split__eps10p0__split0
+SKIP gmsc__mlp__reuse__eps10p0__split0
+TRAIN gmsc__mlp__no_calib__epsNP__split1, n_train=120000, sigma=None
+  epoch 1/10, steps=234, seconds=1.1
+  epoch 2/10, steps=468, seconds=2.3
+  epoch 3/10, steps=702, seconds=3.4
+  epoch 4/10, steps=936, seconds=4.5
+  epoch 5/10, steps=1170, seconds=5.5
+  epoch 6/10, steps=1404, seconds=6.6
+  epoch 7/10, steps=1638, seconds=7.7
+  epoch 8/10, steps=1872, seconds=8.8
+  epoch 9/10, steps=2106, seconds=9.9
+  epoch 10/10, steps=2340, seconds=11.2
+SAVED gmsc__mlp__no_calib__epsNP__split1, verified_total_eps=None, seconds=11.3
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__no_calib__eps0p1__split1, n_train=120000, sigma=8.348388671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=4.4
+  epoch 3/10, steps=702, seconds=6.6
+  epoch 4/10, steps=936, seconds=8.7
+  epoch 5/10, steps=1170, seconds=10.9
+  epoch 6/10, steps=1404, seconds=13.2
+  epoch 7/10, steps=1638, seconds=15.4
+  epoch 8/10, steps=1872, seconds=17.6
+  epoch 9/10, steps=2106, seconds=19.8
+  epoch 10/10, steps=2340, seconds=21.9
+SAVED gmsc__mlp__no_calib__eps0p1__split1, verified_total_eps=0.09989769732341253, seconds=22.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__separate_split__eps0p1__split1, n_train=108000, sigma=8.7847900390625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=2.0
+  epoch 2/10, steps=420, seconds=4.0
+  epoch 3/10, steps=630, seconds=5.9
+  epoch 4/10, steps=840, seconds=7.6
+  epoch 5/10, steps=1050, seconds=9.4
+  epoch 6/10, steps=1260, seconds=11.4
+  epoch 7/10, steps=1470, seconds=13.3
+  epoch 8/10, steps=1680, seconds=15.3
+  epoch 9/10, steps=1890, seconds=17.1
+  epoch 10/10, steps=2100, seconds=19.0
+SAVED gmsc__mlp__separate_split__eps0p1__split1, verified_total_eps=0.099896241027514, seconds=19.3
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__reuse__eps0p1__split1, n_train=120000, sigma=8.6065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.3
+  epoch 2/10, steps=468, seconds=4.3
+  epoch 3/10, steps=702, seconds=6.4
+  epoch 4/10, steps=936, seconds=8.7
+  epoch 5/10, steps=1170, seconds=10.9
+  epoch 6/10, steps=1404, seconds=13.1
+  epoch 7/10, steps=1638, seconds=15.2
+  epoch 8/10, steps=1872, seconds=17.3
+  epoch 9/10, steps=2106, seconds=19.6
+  epoch 10/10, steps=2340, seconds=21.9
+SAVED gmsc__mlp__reuse__eps0p1__split1, verified_total_eps=0.09989354695201459, seconds=22.3
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__no_calib__eps1p0__split1, n_train=120000, sigma=1.1464691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=4.2
+  epoch 3/10, steps=702, seconds=6.5
+  epoch 4/10, steps=936, seconds=8.8
+  epoch 5/10, steps=1170, seconds=10.9
+  epoch 6/10, steps=1404, seconds=12.8
+  epoch 7/10, steps=1638, seconds=15.1
+  epoch 8/10, steps=1872, seconds=17.3
+  epoch 9/10, steps=2106, seconds=19.5
+  epoch 10/10, steps=2340, seconds=21.7
+SAVED gmsc__mlp__no_calib__eps1p0__split1, verified_total_eps=0.999799402399952, seconds=21.8
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__separate_split__eps1p0__split1, n_train=108000, sigma=1.1872100830078125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=2.0
+  epoch 2/10, steps=420, seconds=4.0
+  epoch 3/10, steps=630, seconds=5.8
+  epoch 4/10, steps=840, seconds=7.8
+  epoch 5/10, steps=1050, seconds=9.7
+  epoch 6/10, steps=1260, seconds=11.7
+  epoch 7/10, steps=1470, seconds=13.6
+  epoch 8/10, steps=1680, seconds=15.5
+  epoch 9/10, steps=1890, seconds=17.3
+  epoch 10/10, steps=2100, seconds=19.2
+SAVED gmsc__mlp__separate_split__eps1p0__split1, verified_total_eps=0.9998359340956868, seconds=19.5
+TRAIN gmsc__mlp__reuse__eps1p0__split1, n_train=120000, sigma=1.1811065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.3
+  epoch 3/10, steps=702, seconds=6.4
+  epoch 4/10, steps=936, seconds=8.8
+  epoch 5/10, steps=1170, seconds=10.8
+  epoch 6/10, steps=1404, seconds=13.0
+  epoch 7/10, steps=1638, seconds=15.3
+  epoch 8/10, steps=1872, seconds=17.5
+  epoch 9/10, steps=2106, seconds=19.4
+  epoch 10/10, steps=2340, seconds=21.1
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__reuse__eps1p0__split1, verified_total_eps=0.9998747377076593, seconds=21.7
+TRAIN gmsc__mlp__no_calib__eps10p0__split1, n_train=120000, sigma=0.5152130126953125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=1.9
+  epoch 2/10, steps=468, seconds=3.8
+  epoch 3/10, steps=702, seconds=5.8
+  epoch 4/10, steps=936, seconds=7.6
+  epoch 5/10, steps=1170, seconds=9.3
+  epoch 6/10, steps=1404, seconds=11.1
+  epoch 7/10, steps=1638, seconds=12.7
+  epoch 8/10, steps=1872, seconds=14.5
+  epoch 9/10, steps=2106, seconds=16.4
+  epoch 10/10, steps=2340, seconds=18.3
+SAVED gmsc__mlp__no_calib__eps10p0__split1, verified_total_eps=9.999628716225173, seconds=18.9
+TRAIN gmsc__mlp__separate_split__eps10p0__split1, n_train=108000, sigma=0.5214691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.7
+  epoch 2/10, steps=420, seconds=3.3
+  epoch 3/10, steps=630, seconds=4.8
+  epoch 4/10, steps=840, seconds=6.3
+  epoch 5/10, steps=1050, seconds=8.0
+  epoch 6/10, steps=1260, seconds=9.7
+  epoch 7/10, steps=1470, seconds=11.4
+  epoch 8/10, steps=1680, seconds=13.1
+  epoch 9/10, steps=1890, seconds=14.6
+  epoch 10/10, steps=2100, seconds=16.6
+SAVED gmsc__mlp__separate_split__eps10p0__split1, verified_total_eps=9.99975949501535, seconds=17.5
+TRAIN gmsc__mlp__reuse__eps10p0__split1, n_train=120000, sigma=0.5191802978515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=4.1
+  epoch 3/10, steps=702, seconds=6.3
+  epoch 4/10, steps=936, seconds=8.3
+  epoch 5/10, steps=1170, seconds=10.3
+  epoch 6/10, steps=1404, seconds=12.4
+  epoch 7/10, steps=1638, seconds=14.6
+  epoch 8/10, steps=1872, seconds=16.7
+  epoch 9/10, steps=2106, seconds=18.8
+  epoch 10/10, steps=2340, seconds=20.9
+SAVED gmsc__mlp__reuse__eps10p0__split1, verified_total_eps=9.999056666935667, seconds=23.7
+TRAIN gmsc__mlp__no_calib__epsNP__split2, n_train=120000, sigma=None
+  epoch 1/10, steps=234, seconds=1.2
+  epoch 2/10, steps=468, seconds=2.2
+  epoch 3/10, steps=702, seconds=3.2
+  epoch 4/10, steps=936, seconds=4.2
+  epoch 5/10, steps=1170, seconds=5.3
+  epoch 6/10, steps=1404, seconds=6.4
+  epoch 7/10, steps=1638, seconds=7.4
+  epoch 8/10, steps=1872, seconds=8.6
+  epoch 9/10, steps=2106, seconds=9.7
+  epoch 10/10, steps=2340, seconds=10.7
+SAVED gmsc__mlp__no_calib__epsNP__split2, verified_total_eps=None, seconds=10.8
+TRAIN gmsc__mlp__no_calib__eps0p1__split2, n_train=120000, sigma=8.348388671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.5
+  epoch 3/10, steps=702, seconds=6.7
+  epoch 4/10, steps=936, seconds=9.0
+  epoch 5/10, steps=1170, seconds=11.2
+  epoch 6/10, steps=1404, seconds=13.4
+  epoch 7/10, steps=1638, seconds=15.6
+  epoch 8/10, steps=1872, seconds=17.7
+  epoch 9/10, steps=2106, seconds=19.9
+  epoch 10/10, steps=2340, seconds=22.2
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__no_calib__eps0p1__split2, verified_total_eps=0.09989769732341253, seconds=22.3
+TRAIN gmsc__mlp__separate_split__eps0p1__split2, n_train=108000, sigma=8.7847900390625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.9
+  epoch 2/10, steps=420, seconds=3.8
+  epoch 3/10, steps=630, seconds=5.7
+  epoch 4/10, steps=840, seconds=7.5
+  epoch 5/10, steps=1050, seconds=9.5
+  epoch 6/10, steps=1260, seconds=11.5
+  epoch 7/10, steps=1470, seconds=13.4
+  epoch 8/10, steps=1680, seconds=15.3
+  epoch 9/10, steps=1890, seconds=17.2
+  epoch 10/10, steps=2100, seconds=19.1
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__separate_split__eps0p1__split2, verified_total_eps=0.099896241027514, seconds=19.3
+TRAIN gmsc__mlp__reuse__eps0p1__split2, n_train=120000, sigma=8.6065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.3
+  epoch 2/10, steps=468, seconds=4.5
+  epoch 3/10, steps=702, seconds=6.7
+  epoch 4/10, steps=936, seconds=8.8
+  epoch 5/10, steps=1170, seconds=10.9
+  epoch 6/10, steps=1404, seconds=13.1
+  epoch 7/10, steps=1638, seconds=15.3
+  epoch 8/10, steps=1872, seconds=17.5
+  epoch 9/10, steps=2106, seconds=19.6
+  epoch 10/10, steps=2340, seconds=21.7
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__reuse__eps0p1__split2, verified_total_eps=0.09989354695201459, seconds=22.1
+TRAIN gmsc__mlp__no_calib__eps1p0__split2, n_train=120000, sigma=1.1464691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.4
+  epoch 3/10, steps=702, seconds=6.6
+  epoch 4/10, steps=936, seconds=8.7
+  epoch 5/10, steps=1170, seconds=10.7
+  epoch 6/10, steps=1404, seconds=12.8
+  epoch 7/10, steps=1638, seconds=15.0
+  epoch 8/10, steps=1872, seconds=17.3
+  epoch 9/10, steps=2106, seconds=19.5
+  epoch 10/10, steps=2340, seconds=21.7
+SAVED gmsc__mlp__no_calib__eps1p0__split2, verified_total_eps=0.999799402399952, seconds=21.9
+TRAIN gmsc__mlp__separate_split__eps1p0__split2, n_train=108000, sigma=1.1872100830078125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.8
+  epoch 2/10, steps=420, seconds=3.7
+  epoch 3/10, steps=630, seconds=5.6
+  epoch 4/10, steps=840, seconds=7.6
+  epoch 5/10, steps=1050, seconds=9.5
+  epoch 6/10, steps=1260, seconds=11.5
+  epoch 7/10, steps=1470, seconds=13.4
+  epoch 8/10, steps=1680, seconds=15.4
+  epoch 9/10, steps=1890, seconds=17.3
+  epoch 10/10, steps=2100, seconds=19.3
+SAVED gmsc__mlp__separate_split__eps1p0__split2, verified_total_eps=0.9998359340956868, seconds=19.5
+TRAIN gmsc__mlp__reuse__eps1p0__split2, n_train=120000, sigma=1.1811065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.0
+  epoch 2/10, steps=468, seconds=4.1
+  epoch 3/10, steps=702, seconds=6.4
+  epoch 4/10, steps=936, seconds=8.6
+  epoch 5/10, steps=1170, seconds=10.9
+  epoch 6/10, steps=1404, seconds=13.1
+  epoch 7/10, steps=1638, seconds=15.4
+  epoch 8/10, steps=1872, seconds=17.5
+  epoch 9/10, steps=2106, seconds=19.6
+  epoch 10/10, steps=2340, seconds=21.9
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__reuse__eps1p0__split2, verified_total_eps=0.9998747377076593, seconds=22.6
+TRAIN gmsc__mlp__no_calib__eps10p0__split2, n_train=120000, sigma=0.5152130126953125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.3
+  epoch 2/10, steps=468, seconds=4.4
+  epoch 3/10, steps=702, seconds=6.7
+  epoch 4/10, steps=936, seconds=8.9
+  epoch 5/10, steps=1170, seconds=11.0
+  epoch 6/10, steps=1404, seconds=13.3
+  epoch 7/10, steps=1638, seconds=15.3
+  epoch 8/10, steps=1872, seconds=17.4
+  epoch 9/10, steps=2106, seconds=19.6
+  epoch 10/10, steps=2340, seconds=21.8
+SAVED gmsc__mlp__no_calib__eps10p0__split2, verified_total_eps=9.999628716225173, seconds=22.5
+TRAIN gmsc__mlp__separate_split__eps10p0__split2, n_train=108000, sigma=0.5214691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.9
+  epoch 2/10, steps=420, seconds=3.8
+  epoch 3/10, steps=630, seconds=5.8
+  epoch 4/10, steps=840, seconds=7.7
+  epoch 5/10, steps=1050, seconds=9.6
+  epoch 6/10, steps=1260, seconds=11.5
+  epoch 7/10, steps=1470, seconds=13.5
+  epoch 8/10, steps=1680, seconds=15.5
+  epoch 9/10, steps=1890, seconds=17.3
+  epoch 10/10, steps=2100, seconds=19.3
+SAVED gmsc__mlp__separate_split__eps10p0__split2, verified_total_eps=9.99975949501535, seconds=20.3
+TRAIN gmsc__mlp__reuse__eps10p0__split2, n_train=120000, sigma=0.5191802978515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=4.2
+  epoch 3/10, steps=702, seconds=6.4
+  epoch 4/10, steps=936, seconds=8.6
+  epoch 5/10, steps=1170, seconds=10.8
+  epoch 6/10, steps=1404, seconds=13.0
+  epoch 7/10, steps=1638, seconds=15.1
+  epoch 8/10, steps=1872, seconds=17.3
+  epoch 9/10, steps=2106, seconds=19.5
+  epoch 10/10, steps=2340, seconds=21.8
+SAVED gmsc__mlp__reuse__eps10p0__split2, verified_total_eps=9.999056666935667, seconds=24.7
+TRAIN gmsc__mlp__no_calib__epsNP__split3, n_train=120000, sigma=None
+  epoch 1/10, steps=234, seconds=1.2
+  epoch 2/10, steps=468, seconds=2.3
+  epoch 3/10, steps=702, seconds=3.3
+  epoch 4/10, steps=936, seconds=4.4
+  epoch 5/10, steps=1170, seconds=5.6
+  epoch 6/10, steps=1404, seconds=6.7
+  epoch 7/10, steps=1638, seconds=7.8
+  epoch 8/10, steps=1872, seconds=8.9
+  epoch 9/10, steps=2106, seconds=10.0
+  epoch 10/10, steps=2340, seconds=11.0
+SAVED gmsc__mlp__no_calib__epsNP__split3, verified_total_eps=None, seconds=11.1
+TRAIN gmsc__mlp__no_calib__eps0p1__split3, n_train=120000, sigma=8.348388671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=4.3
+  epoch 3/10, steps=702, seconds=6.5
+  epoch 4/10, steps=936, seconds=8.8
+  epoch 5/10, steps=1170, seconds=11.0
+  epoch 6/10, steps=1404, seconds=13.3
+  epoch 7/10, steps=1638, seconds=15.4
+  epoch 8/10, steps=1872, seconds=17.6
+  epoch 9/10, steps=2106, seconds=19.8
+  epoch 10/10, steps=2340, seconds=22.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__no_calib__eps0p1__split3, verified_total_eps=0.09989769732341253, seconds=22.2
+TRAIN gmsc__mlp__separate_split__eps0p1__split3, n_train=108000, sigma=8.7847900390625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.8
+  epoch 2/10, steps=420, seconds=3.7
+  epoch 3/10, steps=630, seconds=5.7
+  epoch 4/10, steps=840, seconds=7.6
+  epoch 5/10, steps=1050, seconds=9.5
+  epoch 6/10, steps=1260, seconds=11.3
+  epoch 7/10, steps=1470, seconds=13.2
+  epoch 8/10, steps=1680, seconds=15.2
+  epoch 9/10, steps=1890, seconds=17.1
+  epoch 10/10, steps=2100, seconds=19.1
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__separate_split__eps0p1__split3, verified_total_eps=0.099896241027514, seconds=19.3
+TRAIN gmsc__mlp__reuse__eps0p1__split3, n_train=120000, sigma=8.6065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.4
+  epoch 3/10, steps=702, seconds=6.5
+  epoch 4/10, steps=936, seconds=8.7
+  epoch 5/10, steps=1170, seconds=10.9
+  epoch 6/10, steps=1404, seconds=13.1
+  epoch 7/10, steps=1638, seconds=15.2
+  epoch 8/10, steps=1872, seconds=17.4
+  epoch 9/10, steps=2106, seconds=19.7
+  epoch 10/10, steps=2340, seconds=21.9
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__reuse__eps0p1__split3, verified_total_eps=0.09989354695201459, seconds=22.3
+TRAIN gmsc__mlp__no_calib__eps1p0__split3, n_train=120000, sigma=1.1464691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.3
+  epoch 3/10, steps=702, seconds=6.4
+  epoch 4/10, steps=936, seconds=8.5
+  epoch 5/10, steps=1170, seconds=10.8
+  epoch 6/10, steps=1404, seconds=13.0
+  epoch 7/10, steps=1638, seconds=15.1
+  epoch 8/10, steps=1872, seconds=17.3
+  epoch 9/10, steps=2106, seconds=19.3
+  epoch 10/10, steps=2340, seconds=21.4
+SAVED gmsc__mlp__no_calib__eps1p0__split3, verified_total_eps=0.999799402399952, seconds=21.6
+TRAIN gmsc__mlp__separate_split__eps1p0__split3, n_train=108000, sigma=1.1872100830078125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.9
+  epoch 2/10, steps=420, seconds=3.7
+  epoch 3/10, steps=630, seconds=5.5
+  epoch 4/10, steps=840, seconds=7.5
+  epoch 5/10, steps=1050, seconds=9.5
+  epoch 6/10, steps=1260, seconds=11.4
+  epoch 7/10, steps=1470, seconds=13.4
+  epoch 8/10, steps=1680, seconds=15.3
+  epoch 9/10, steps=1890, seconds=17.2
+  epoch 10/10, steps=2100, seconds=19.0
+SAVED gmsc__mlp__separate_split__eps1p0__split3, verified_total_eps=0.9998359340956868, seconds=19.3
+TRAIN gmsc__mlp__reuse__eps1p0__split3, n_train=120000, sigma=1.1811065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.4
+  epoch 3/10, steps=702, seconds=6.5
+  epoch 4/10, steps=936, seconds=8.8
+  epoch 5/10, steps=1170, seconds=10.9
+  epoch 6/10, steps=1404, seconds=13.1
+  epoch 7/10, steps=1638, seconds=15.3
+  epoch 8/10, steps=1872, seconds=17.6
+  epoch 9/10, steps=2106, seconds=19.6
+  epoch 10/10, steps=2340, seconds=21.9
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__reuse__eps1p0__split3, verified_total_eps=0.9998747377076593, seconds=22.6
+TRAIN gmsc__mlp__no_calib__eps10p0__split3, n_train=120000, sigma=0.5152130126953125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=4.3
+  epoch 3/10, steps=702, seconds=6.4
+  epoch 4/10, steps=936, seconds=8.6
+  epoch 5/10, steps=1170, seconds=10.8
+  epoch 6/10, steps=1404, seconds=12.9
+  epoch 7/10, steps=1638, seconds=15.1
+  epoch 8/10, steps=1872, seconds=17.4
+  epoch 9/10, steps=2106, seconds=19.1
+  epoch 10/10, steps=2340, seconds=20.2
+SAVED gmsc__mlp__no_calib__eps10p0__split3, verified_total_eps=9.999628716225173, seconds=20.7
+TRAIN gmsc__mlp__separate_split__eps10p0__split3, n_train=108000, sigma=0.5214691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.8
+  epoch 2/10, steps=420, seconds=3.7
+  epoch 3/10, steps=630, seconds=5.6
+  epoch 4/10, steps=840, seconds=7.4
+  epoch 5/10, steps=1050, seconds=9.2
+  epoch 6/10, steps=1260, seconds=11.1
+  epoch 7/10, steps=1470, seconds=13.0
+  epoch 8/10, steps=1680, seconds=14.9
+  epoch 9/10, steps=1890, seconds=16.9
+  epoch 10/10, steps=2100, seconds=18.8
+SAVED gmsc__mlp__separate_split__eps10p0__split3, verified_total_eps=9.99975949501535, seconds=19.8
+TRAIN gmsc__mlp__reuse__eps10p0__split3, n_train=120000, sigma=0.5191802978515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.3
+  epoch 3/10, steps=702, seconds=6.5
+  epoch 4/10, steps=936, seconds=8.8
+  epoch 5/10, steps=1170, seconds=11.0
+  epoch 6/10, steps=1404, seconds=13.2
+  epoch 7/10, steps=1638, seconds=15.1
+  epoch 8/10, steps=1872, seconds=17.3
+  epoch 9/10, steps=2106, seconds=19.5
+  epoch 10/10, steps=2340, seconds=20.7
+SAVED gmsc__mlp__reuse__eps10p0__split3, verified_total_eps=9.999056666935667, seconds=22.5
+TRAIN gmsc__mlp__no_calib__epsNP__split4, n_train=120000, sigma=None
+  epoch 1/10, steps=234, seconds=1.1
+  epoch 2/10, steps=468, seconds=2.2
+  epoch 3/10, steps=702, seconds=3.4
+  epoch 4/10, steps=936, seconds=4.6
+  epoch 5/10, steps=1170, seconds=5.9
+  epoch 6/10, steps=1404, seconds=7.4
+  epoch 7/10, steps=1638, seconds=8.8
+  epoch 8/10, steps=1872, seconds=10.1
+  epoch 9/10, steps=2106, seconds=11.4
+  epoch 10/10, steps=2340, seconds=12.6
+SAVED gmsc__mlp__no_calib__epsNP__split4, verified_total_eps=None, seconds=12.7
+TRAIN gmsc__mlp__no_calib__eps0p1__split4, n_train=120000, sigma=8.348388671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.3
+  epoch 2/10, steps=468, seconds=4.3
+  epoch 3/10, steps=702, seconds=6.2
+  epoch 4/10, steps=936, seconds=7.9
+  epoch 5/10, steps=1170, seconds=9.6
+  epoch 6/10, steps=1404, seconds=11.2
+  epoch 7/10, steps=1638, seconds=13.3
+  epoch 8/10, steps=1872, seconds=15.2
+  epoch 9/10, steps=2106, seconds=17.0
+  epoch 10/10, steps=2340, seconds=18.9
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__no_calib__eps0p1__split4, verified_total_eps=0.09989769732341253, seconds=19.0
+TRAIN gmsc__mlp__separate_split__eps0p1__split4, n_train=108000, sigma=8.7847900390625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.7
+  epoch 2/10, steps=420, seconds=3.4
+  epoch 3/10, steps=630, seconds=5.1
+  epoch 4/10, steps=840, seconds=6.8
+  epoch 5/10, steps=1050, seconds=8.5
+  epoch 6/10, steps=1260, seconds=10.2
+  epoch 7/10, steps=1470, seconds=11.9
+  epoch 8/10, steps=1680, seconds=13.7
+  epoch 9/10, steps=1890, seconds=15.4
+  epoch 10/10, steps=2100, seconds=17.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__separate_split__eps0p1__split4, verified_total_eps=0.099896241027514, seconds=17.2
+TRAIN gmsc__mlp__reuse__eps0p1__split4, n_train=120000, sigma=8.6065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.6
+  epoch 3/10, steps=702, seconds=6.3
+  epoch 4/10, steps=936, seconds=7.9
+  epoch 5/10, steps=1170, seconds=9.7
+  epoch 6/10, steps=1404, seconds=11.5
+  epoch 7/10, steps=1638, seconds=13.4
+  epoch 8/10, steps=1872, seconds=15.5
+  epoch 9/10, steps=2106, seconds=17.4
+  epoch 10/10, steps=2340, seconds=19.5
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__reuse__eps0p1__split4, verified_total_eps=0.09989354695201459, seconds=19.8
+TRAIN gmsc__mlp__no_calib__eps1p0__split4, n_train=120000, sigma=1.1464691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.3
+  epoch 3/10, steps=702, seconds=6.3
+  epoch 4/10, steps=936, seconds=8.4
+  epoch 5/10, steps=1170, seconds=10.3
+  epoch 6/10, steps=1404, seconds=12.1
+  epoch 7/10, steps=1638, seconds=14.1
+  epoch 8/10, steps=1872, seconds=15.9
+  epoch 9/10, steps=2106, seconds=17.8
+  epoch 10/10, steps=2340, seconds=19.7
+SAVED gmsc__mlp__no_calib__eps1p0__split4, verified_total_eps=0.999799402399952, seconds=19.9
+TRAIN gmsc__mlp__separate_split__eps1p0__split4, n_train=108000, sigma=1.1872100830078125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.7
+  epoch 2/10, steps=420, seconds=3.4
+  epoch 3/10, steps=630, seconds=5.5
+  epoch 4/10, steps=840, seconds=7.5
+  epoch 5/10, steps=1050, seconds=9.2
+  epoch 6/10, steps=1260, seconds=10.7
+  epoch 7/10, steps=1470, seconds=12.3
+  epoch 8/10, steps=1680, seconds=13.9
+  epoch 9/10, steps=1890, seconds=15.5
+  epoch 10/10, steps=2100, seconds=17.1
+SAVED gmsc__mlp__separate_split__eps1p0__split4, verified_total_eps=0.9998359340956868, seconds=17.4
+TRAIN gmsc__mlp__reuse__eps1p0__split4, n_train=120000, sigma=1.1811065673828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.0
+  epoch 2/10, steps=468, seconds=3.8
+  epoch 3/10, steps=702, seconds=5.5
+  epoch 4/10, steps=936, seconds=7.3
+  epoch 5/10, steps=1170, seconds=9.1
+  epoch 6/10, steps=1404, seconds=10.8
+  epoch 7/10, steps=1638, seconds=12.5
+  epoch 8/10, steps=1872, seconds=14.3
+  epoch 9/10, steps=2106, seconds=15.9
+  epoch 10/10, steps=2340, seconds=17.5
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED gmsc__mlp__reuse__eps1p0__split4, verified_total_eps=0.9998747377076593, seconds=18.0
+TRAIN gmsc__mlp__no_calib__eps10p0__split4, n_train=120000, sigma=0.5152130126953125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.0
+  epoch 2/10, steps=468, seconds=4.1
+  epoch 3/10, steps=702, seconds=6.2
+  epoch 4/10, steps=936, seconds=8.2
+  epoch 5/10, steps=1170, seconds=10.3
+  epoch 6/10, steps=1404, seconds=12.3
+  epoch 7/10, steps=1638, seconds=14.7
+  epoch 8/10, steps=1872, seconds=16.7
+  epoch 9/10, steps=2106, seconds=18.5
+  epoch 10/10, steps=2340, seconds=20.3
+SAVED gmsc__mlp__no_calib__eps10p0__split4, verified_total_eps=9.999628716225173, seconds=20.9
+TRAIN gmsc__mlp__separate_split__eps10p0__split4, n_train=108000, sigma=0.5214691162109375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=210, seconds=1.8
+  epoch 2/10, steps=420, seconds=3.7
+  epoch 3/10, steps=630, seconds=5.3
+  epoch 4/10, steps=840, seconds=7.0
+  epoch 5/10, steps=1050, seconds=8.7
+  epoch 6/10, steps=1260, seconds=10.5
+  epoch 7/10, steps=1470, seconds=12.2
+  epoch 8/10, steps=1680, seconds=14.0
+  epoch 9/10, steps=1890, seconds=15.8
+  epoch 10/10, steps=2100, seconds=17.5
+SAVED gmsc__mlp__separate_split__eps10p0__split4, verified_total_eps=9.99975949501535, seconds=18.7
+TRAIN gmsc__mlp__reuse__eps10p0__split4, n_train=120000, sigma=0.5191802978515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=3.9
+  epoch 3/10, steps=702, seconds=5.7
+  epoch 4/10, steps=936, seconds=7.8
+  epoch 5/10, steps=1170, seconds=9.8
+  epoch 6/10, steps=1404, seconds=11.8
+  epoch 7/10, steps=1638, seconds=14.0
+  epoch 8/10, steps=1872, seconds=16.2
+  epoch 9/10, steps=2106, seconds=18.4
+  epoch 10/10, steps=2340, seconds=20.4
+SAVED gmsc__mlp__reuse__eps10p0__split4, verified_total_eps=9.999056666935667, seconds=23.2
+SKIP uci__mlp__no_calib__epsNP__split0
+SKIP uci__mlp__no_calib__eps0p1__split0
+SKIP uci__mlp__separate_split__eps0p1__split0
+SKIP uci__mlp__reuse__eps0p1__split0
+SKIP uci__mlp__no_calib__eps1p0__split0
+SKIP uci__mlp__separate_split__eps1p0__split0
+SKIP uci__mlp__reuse__eps1p0__split0
+SKIP uci__mlp__no_calib__eps10p0__split0
+SKIP uci__mlp__separate_split__eps10p0__split0
+SKIP uci__mlp__reuse__eps10p0__split0
+TRAIN uci__mlp__no_calib__epsNP__split1, n_train=24000, sigma=None
+  epoch 1/10, steps=93, seconds=0.3
+  epoch 2/10, steps=186, seconds=0.7
+  epoch 3/10, steps=279, seconds=1.0
+  epoch 4/10, steps=372, seconds=1.4
+  epoch 5/10, steps=465, seconds=1.7
+  epoch 6/10, steps=558, seconds=1.9
+  epoch 7/10, steps=651, seconds=2.2
+  epoch 8/10, steps=744, seconds=2.5
+  epoch 9/10, steps=837, seconds=2.8
+  epoch 10/10, steps=930, seconds=3.1
+SAVED uci__mlp__no_calib__epsNP__split1, verified_total_eps=None, seconds=3.2
+TRAIN uci__mlp__no_calib__eps0p1__split1, n_train=24000, sigma=11.1004638671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.6
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.7
+  epoch 5/10, steps=465, seconds=3.2
+  epoch 6/10, steps=558, seconds=3.8
+  epoch 7/10, steps=651, seconds=4.5
+  epoch 8/10, steps=744, seconds=5.2
+  epoch 9/10, steps=837, seconds=5.7
+  epoch 10/10, steps=930, seconds=6.3
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__no_calib__eps0p1__split1, verified_total_eps=0.09989858307921569, seconds=6.4
+TRAIN uci__mlp__separate_split__eps0p1__split1, n_train=21600, sigma=11.7193603515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.5
+  epoch 2/10, steps=168, seconds=1.1
+  epoch 3/10, steps=252, seconds=1.6
+  epoch 4/10, steps=336, seconds=2.1
+  epoch 5/10, steps=420, seconds=2.7
+  epoch 6/10, steps=504, seconds=3.3
+  epoch 7/10, steps=588, seconds=3.8
+  epoch 8/10, steps=672, seconds=4.4
+  epoch 9/10, steps=756, seconds=5.2
+  epoch 10/10, steps=840, seconds=5.7
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__separate_split__eps0p1__split1, verified_total_eps=0.09989952368650037, seconds=5.9
+TRAIN uci__mlp__reuse__eps0p1__split1, n_train=24000, sigma=11.474609375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.1
+  epoch 4/10, steps=372, seconds=2.7
+  epoch 5/10, steps=465, seconds=3.3
+  epoch 6/10, steps=558, seconds=3.9
+  epoch 7/10, steps=651, seconds=4.5
+  epoch 8/10, steps=744, seconds=5.2
+  epoch 9/10, steps=837, seconds=5.8
+  epoch 10/10, steps=930, seconds=6.5
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__reuse__eps0p1__split1, verified_total_eps=0.09989718867763514, seconds=6.8
+TRAIN uci__mlp__no_calib__eps1p0__split1, n_train=24000, sigma=1.456451416015625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.6
+  epoch 2/10, steps=186, seconds=1.3
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.6
+  epoch 5/10, steps=465, seconds=3.3
+  epoch 6/10, steps=558, seconds=3.9
+  epoch 7/10, steps=651, seconds=4.6
+  epoch 8/10, steps=744, seconds=5.2
+  epoch 9/10, steps=837, seconds=5.8
+  epoch 10/10, steps=930, seconds=6.4
+SAVED uci__mlp__no_calib__eps1p0__split1, verified_total_eps=0.9998849451532749, seconds=6.6
+TRAIN uci__mlp__separate_split__eps1p0__split1, n_train=21600, sigma=1.5203094482421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.5
+  epoch 2/10, steps=168, seconds=1.2
+  epoch 3/10, steps=252, seconds=1.9
+  epoch 4/10, steps=336, seconds=2.5
+  epoch 5/10, steps=420, seconds=3.0
+  epoch 6/10, steps=504, seconds=3.6
+  epoch 7/10, steps=588, seconds=4.1
+  epoch 8/10, steps=672, seconds=4.7
+  epoch 9/10, steps=756, seconds=5.2
+  epoch 10/10, steps=840, seconds=5.7
+SAVED uci__mlp__separate_split__eps1p0__split1, verified_total_eps=0.9998551505872533, seconds=5.9
+TRAIN uci__mlp__reuse__eps1p0__split1, n_train=24000, sigma=1.511688232421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.6
+  epoch 2/10, steps=186, seconds=1.3
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.8
+  epoch 5/10, steps=465, seconds=3.4
+  epoch 6/10, steps=558, seconds=4.1
+  epoch 7/10, steps=651, seconds=4.7
+  epoch 8/10, steps=744, seconds=5.6
+  epoch 9/10, steps=837, seconds=6.4
+  epoch 10/10, steps=930, seconds=7.2
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__reuse__eps1p0__split1, verified_total_eps=0.9998790450962358, seconds=7.6
+TRAIN uci__mlp__no_calib__eps10p0__split1, n_train=24000, sigma=0.551300048828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.1
+  epoch 4/10, steps=372, seconds=2.8
+  epoch 5/10, steps=465, seconds=3.5
+  epoch 6/10, steps=558, seconds=4.2
+  epoch 7/10, steps=651, seconds=5.0
+  epoch 8/10, steps=744, seconds=5.9
+  epoch 9/10, steps=837, seconds=6.7
+  epoch 10/10, steps=930, seconds=7.4
+SAVED uci__mlp__no_calib__eps10p0__split1, verified_total_eps=9.997734932223127, seconds=7.9
+TRAIN uci__mlp__separate_split__eps10p0__split1, n_train=21600, sigma=0.5596923828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.7
+  epoch 2/10, steps=168, seconds=1.4
+  epoch 3/10, steps=252, seconds=2.1
+  epoch 4/10, steps=336, seconds=2.8
+  epoch 5/10, steps=420, seconds=3.5
+  epoch 6/10, steps=504, seconds=4.1
+  epoch 7/10, steps=588, seconds=4.8
+  epoch 8/10, steps=672, seconds=5.6
+  epoch 9/10, steps=756, seconds=6.3
+  epoch 10/10, steps=840, seconds=7.0
+SAVED uci__mlp__separate_split__eps10p0__split1, verified_total_eps=9.999145631854427, seconds=7.8
+TRAIN uci__mlp__reuse__eps10p0__split1, n_train=24000, sigma=0.5568695068359375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.5
+  epoch 5/10, steps=465, seconds=3.1
+  epoch 6/10, steps=558, seconds=3.8
+  epoch 7/10, steps=651, seconds=4.4
+  epoch 8/10, steps=744, seconds=5.0
+  epoch 9/10, steps=837, seconds=5.6
+  epoch 10/10, steps=930, seconds=6.2
+SAVED uci__mlp__reuse__eps10p0__split1, verified_total_eps=9.997809496448848, seconds=7.9
+TRAIN uci__mlp__no_calib__epsNP__split2, n_train=24000, sigma=None
+  epoch 1/10, steps=93, seconds=0.3
+  epoch 2/10, steps=186, seconds=0.7
+  epoch 3/10, steps=279, seconds=1.0
+  epoch 4/10, steps=372, seconds=1.4
+  epoch 5/10, steps=465, seconds=1.7
+  epoch 6/10, steps=558, seconds=2.0
+  epoch 7/10, steps=651, seconds=2.3
+  epoch 8/10, steps=744, seconds=2.6
+  epoch 9/10, steps=837, seconds=2.9
+  epoch 10/10, steps=930, seconds=3.1
+SAVED uci__mlp__no_calib__epsNP__split2, verified_total_eps=None, seconds=3.2
+TRAIN uci__mlp__no_calib__eps0p1__split2, n_train=24000, sigma=11.1004638671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.7
+  epoch 5/10, steps=465, seconds=3.3
+  epoch 6/10, steps=558, seconds=3.9
+  epoch 7/10, steps=651, seconds=4.6
+  epoch 8/10, steps=744, seconds=5.2
+  epoch 9/10, steps=837, seconds=5.8
+  epoch 10/10, steps=930, seconds=6.4
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__no_calib__eps0p1__split2, verified_total_eps=0.09989858307921569, seconds=6.5
+TRAIN uci__mlp__separate_split__eps0p1__split2, n_train=21600, sigma=11.7193603515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.6
+  epoch 2/10, steps=168, seconds=1.2
+  epoch 3/10, steps=252, seconds=1.8
+  epoch 4/10, steps=336, seconds=2.4
+  epoch 5/10, steps=420, seconds=3.0
+  epoch 6/10, steps=504, seconds=3.6
+  epoch 7/10, steps=588, seconds=4.2
+  epoch 8/10, steps=672, seconds=4.8
+  epoch 9/10, steps=756, seconds=5.3
+  epoch 10/10, steps=840, seconds=5.9
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__separate_split__eps0p1__split2, verified_total_eps=0.09989952368650037, seconds=6.1
+TRAIN uci__mlp__reuse__eps0p1__split2, n_train=24000, sigma=11.474609375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.6
+  epoch 2/10, steps=186, seconds=1.3
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.8
+  epoch 5/10, steps=465, seconds=3.4
+  epoch 6/10, steps=558, seconds=4.0
+  epoch 7/10, steps=651, seconds=4.5
+  epoch 8/10, steps=744, seconds=5.2
+  epoch 9/10, steps=837, seconds=5.8
+  epoch 10/10, steps=930, seconds=6.5
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__reuse__eps0p1__split2, verified_total_eps=0.09989718867763514, seconds=6.8
+TRAIN uci__mlp__no_calib__eps1p0__split2, n_train=24000, sigma=1.456451416015625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.6
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.1
+  epoch 4/10, steps=372, seconds=2.7
+  epoch 5/10, steps=465, seconds=3.3
+  epoch 6/10, steps=558, seconds=4.0
+  epoch 7/10, steps=651, seconds=4.7
+  epoch 8/10, steps=744, seconds=5.3
+  epoch 9/10, steps=837, seconds=5.9
+  epoch 10/10, steps=930, seconds=6.6
+SAVED uci__mlp__no_calib__eps1p0__split2, verified_total_eps=0.9998849451532749, seconds=6.7
+TRAIN uci__mlp__separate_split__eps1p0__split2, n_train=21600, sigma=1.5203094482421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.6
+  epoch 2/10, steps=168, seconds=1.3
+  epoch 3/10, steps=252, seconds=1.9
+  epoch 4/10, steps=336, seconds=2.6
+  epoch 5/10, steps=420, seconds=3.2
+  epoch 6/10, steps=504, seconds=3.9
+  epoch 7/10, steps=588, seconds=4.5
+  epoch 8/10, steps=672, seconds=5.1
+  epoch 9/10, steps=756, seconds=5.8
+  epoch 10/10, steps=840, seconds=6.5
+SAVED uci__mlp__separate_split__eps1p0__split2, verified_total_eps=0.9998551505872533, seconds=6.7
+TRAIN uci__mlp__reuse__eps1p0__split2, n_train=24000, sigma=1.511688232421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.1
+  epoch 4/10, steps=372, seconds=2.8
+  epoch 5/10, steps=465, seconds=3.5
+  epoch 6/10, steps=558, seconds=4.1
+  epoch 7/10, steps=651, seconds=4.8
+  epoch 8/10, steps=744, seconds=5.4
+  epoch 9/10, steps=837, seconds=6.0
+  epoch 10/10, steps=930, seconds=6.7
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__reuse__eps1p0__split2, verified_total_eps=0.9998790450962358, seconds=7.1
+TRAIN uci__mlp__no_calib__eps10p0__split2, n_train=24000, sigma=0.551300048828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.3
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.8
+  epoch 5/10, steps=465, seconds=3.5
+  epoch 6/10, steps=558, seconds=4.1
+  epoch 7/10, steps=651, seconds=4.7
+  epoch 8/10, steps=744, seconds=5.3
+  epoch 9/10, steps=837, seconds=5.9
+  epoch 10/10, steps=930, seconds=6.4
+SAVED uci__mlp__no_calib__eps10p0__split2, verified_total_eps=9.997734932223127, seconds=7.0
+TRAIN uci__mlp__separate_split__eps10p0__split2, n_train=21600, sigma=0.5596923828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.5
+  epoch 2/10, steps=168, seconds=1.1
+  epoch 3/10, steps=252, seconds=1.6
+  epoch 4/10, steps=336, seconds=2.1
+  epoch 5/10, steps=420, seconds=2.7
+  epoch 6/10, steps=504, seconds=3.3
+  epoch 7/10, steps=588, seconds=3.8
+  epoch 8/10, steps=672, seconds=4.4
+  epoch 9/10, steps=756, seconds=4.9
+  epoch 10/10, steps=840, seconds=5.4
+SAVED uci__mlp__separate_split__eps10p0__split2, verified_total_eps=9.999145631854427, seconds=6.3
+TRAIN uci__mlp__reuse__eps10p0__split2, n_train=24000, sigma=0.5568695068359375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.6
+  epoch 2/10, steps=186, seconds=1.3
+  epoch 3/10, steps=279, seconds=1.9
+  epoch 4/10, steps=372, seconds=2.5
+  epoch 5/10, steps=465, seconds=3.1
+  epoch 6/10, steps=558, seconds=3.7
+  epoch 7/10, steps=651, seconds=4.4
+  epoch 8/10, steps=744, seconds=5.0
+  epoch 9/10, steps=837, seconds=5.6
+  epoch 10/10, steps=930, seconds=6.2
+SAVED uci__mlp__reuse__eps10p0__split2, verified_total_eps=9.997809496448848, seconds=7.9
+TRAIN uci__mlp__no_calib__epsNP__split3, n_train=24000, sigma=None
+  epoch 1/10, steps=93, seconds=0.3
+  epoch 2/10, steps=186, seconds=0.5
+  epoch 3/10, steps=279, seconds=0.9
+  epoch 4/10, steps=372, seconds=1.2
+  epoch 5/10, steps=465, seconds=1.6
+  epoch 6/10, steps=558, seconds=1.8
+  epoch 7/10, steps=651, seconds=2.2
+  epoch 8/10, steps=744, seconds=2.5
+  epoch 9/10, steps=837, seconds=2.8
+  epoch 10/10, steps=930, seconds=3.1
+SAVED uci__mlp__no_calib__epsNP__split3, verified_total_eps=None, seconds=3.2
+TRAIN uci__mlp__no_calib__eps0p1__split3, n_train=24000, sigma=11.1004638671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.6
+  epoch 2/10, steps=186, seconds=1.3
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.7
+  epoch 5/10, steps=465, seconds=3.3
+  epoch 6/10, steps=558, seconds=3.9
+  epoch 7/10, steps=651, seconds=4.6
+  epoch 8/10, steps=744, seconds=5.4
+  epoch 9/10, steps=837, seconds=6.0
+  epoch 10/10, steps=930, seconds=6.6
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__no_calib__eps0p1__split3, verified_total_eps=0.09989858307921569, seconds=6.7
+TRAIN uci__mlp__separate_split__eps0p1__split3, n_train=21600, sigma=11.7193603515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.5
+  epoch 2/10, steps=168, seconds=1.2
+  epoch 3/10, steps=252, seconds=1.9
+  epoch 4/10, steps=336, seconds=2.6
+  epoch 5/10, steps=420, seconds=3.3
+  epoch 6/10, steps=504, seconds=4.0
+  epoch 7/10, steps=588, seconds=4.6
+  epoch 8/10, steps=672, seconds=5.2
+  epoch 9/10, steps=756, seconds=5.8
+  epoch 10/10, steps=840, seconds=6.4
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__separate_split__eps0p1__split3, verified_total_eps=0.09989952368650037, seconds=6.6
+TRAIN uci__mlp__reuse__eps0p1__split3, n_train=24000, sigma=11.474609375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.1
+  epoch 4/10, steps=372, seconds=2.8
+  epoch 5/10, steps=465, seconds=3.4
+  epoch 6/10, steps=558, seconds=4.1
+  epoch 7/10, steps=651, seconds=4.7
+  epoch 8/10, steps=744, seconds=5.3
+  epoch 9/10, steps=837, seconds=6.0
+  epoch 10/10, steps=930, seconds=6.6
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__reuse__eps0p1__split3, verified_total_eps=0.09989718867763514, seconds=6.9
+TRAIN uci__mlp__no_calib__eps1p0__split3, n_train=24000, sigma=1.456451416015625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.7
+  epoch 5/10, steps=465, seconds=3.4
+  epoch 6/10, steps=558, seconds=4.1
+  epoch 7/10, steps=651, seconds=4.8
+  epoch 8/10, steps=744, seconds=5.5
+  epoch 9/10, steps=837, seconds=6.1
+  epoch 10/10, steps=930, seconds=6.9
+SAVED uci__mlp__no_calib__eps1p0__split3, verified_total_eps=0.9998849451532749, seconds=7.0
+TRAIN uci__mlp__separate_split__eps1p0__split3, n_train=21600, sigma=1.5203094482421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.6
+  epoch 2/10, steps=168, seconds=1.3
+  epoch 3/10, steps=252, seconds=1.9
+  epoch 4/10, steps=336, seconds=2.5
+  epoch 5/10, steps=420, seconds=3.1
+  epoch 6/10, steps=504, seconds=3.8
+  epoch 7/10, steps=588, seconds=4.4
+  epoch 8/10, steps=672, seconds=5.0
+  epoch 9/10, steps=756, seconds=5.7
+  epoch 10/10, steps=840, seconds=6.3
+SAVED uci__mlp__separate_split__eps1p0__split3, verified_total_eps=0.9998551505872533, seconds=6.5
+TRAIN uci__mlp__reuse__eps1p0__split3, n_train=24000, sigma=1.511688232421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.6
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.8
+  epoch 5/10, steps=465, seconds=3.4
+  epoch 6/10, steps=558, seconds=4.0
+  epoch 7/10, steps=651, seconds=4.7
+  epoch 8/10, steps=744, seconds=5.4
+  epoch 9/10, steps=837, seconds=6.1
+  epoch 10/10, steps=930, seconds=6.7
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__reuse__eps1p0__split3, verified_total_eps=0.9998790450962358, seconds=7.1
+TRAIN uci__mlp__no_calib__eps10p0__split3, n_train=24000, sigma=0.551300048828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.6
+  epoch 2/10, steps=186, seconds=1.3
+  epoch 3/10, steps=279, seconds=2.0
+  epoch 4/10, steps=372, seconds=2.6
+  epoch 5/10, steps=465, seconds=3.3
+  epoch 6/10, steps=558, seconds=4.0
+  epoch 7/10, steps=651, seconds=4.6
+  epoch 8/10, steps=744, seconds=5.2
+  epoch 9/10, steps=837, seconds=6.0
+  epoch 10/10, steps=930, seconds=6.8
+SAVED uci__mlp__no_calib__eps10p0__split3, verified_total_eps=9.997734932223127, seconds=7.4
+TRAIN uci__mlp__separate_split__eps10p0__split3, n_train=21600, sigma=0.5596923828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.6
+  epoch 2/10, steps=168, seconds=1.2
+  epoch 3/10, steps=252, seconds=1.9
+  epoch 4/10, steps=336, seconds=2.5
+  epoch 5/10, steps=420, seconds=3.1
+  epoch 6/10, steps=504, seconds=3.8
+  epoch 7/10, steps=588, seconds=4.5
+  epoch 8/10, steps=672, seconds=5.0
+  epoch 9/10, steps=756, seconds=5.7
+  epoch 10/10, steps=840, seconds=6.3
+SAVED uci__mlp__separate_split__eps10p0__split3, verified_total_eps=9.999145631854427, seconds=7.2
+TRAIN uci__mlp__reuse__eps10p0__split3, n_train=24000, sigma=0.5568695068359375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.8
+  epoch 2/10, steps=186, seconds=1.5
+  epoch 3/10, steps=279, seconds=2.3
+  epoch 4/10, steps=372, seconds=3.0
+  epoch 5/10, steps=465, seconds=3.8
+  epoch 6/10, steps=558, seconds=4.6
+  epoch 7/10, steps=651, seconds=5.2
+  epoch 8/10, steps=744, seconds=5.9
+  epoch 9/10, steps=837, seconds=6.7
+  epoch 10/10, steps=930, seconds=7.4
+SAVED uci__mlp__reuse__eps10p0__split3, verified_total_eps=9.997809496448848, seconds=9.3
+TRAIN uci__mlp__no_calib__epsNP__split4, n_train=24000, sigma=None
+  epoch 1/10, steps=93, seconds=0.4
+  epoch 2/10, steps=186, seconds=0.8
+  epoch 3/10, steps=279, seconds=1.1
+  epoch 4/10, steps=372, seconds=1.4
+  epoch 5/10, steps=465, seconds=1.7
+  epoch 6/10, steps=558, seconds=2.1
+  epoch 7/10, steps=651, seconds=2.4
+  epoch 8/10, steps=744, seconds=2.7
+  epoch 9/10, steps=837, seconds=3.1
+  epoch 10/10, steps=930, seconds=3.4
+SAVED uci__mlp__no_calib__epsNP__split4, verified_total_eps=None, seconds=3.4
+TRAIN uci__mlp__no_calib__eps0p1__split4, n_train=24000, sigma=11.1004638671875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.8
+  epoch 2/10, steps=186, seconds=1.5
+  epoch 3/10, steps=279, seconds=2.3
+  epoch 4/10, steps=372, seconds=3.0
+  epoch 5/10, steps=465, seconds=3.8
+  epoch 6/10, steps=558, seconds=4.6
+  epoch 7/10, steps=651, seconds=5.3
+  epoch 8/10, steps=744, seconds=5.7
+  epoch 9/10, steps=837, seconds=6.1
+  epoch 10/10, steps=930, seconds=6.6
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__no_calib__eps0p1__split4, verified_total_eps=0.09989858307921569, seconds=6.6
+TRAIN uci__mlp__separate_split__eps0p1__split4, n_train=21600, sigma=11.7193603515625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.6
+  epoch 2/10, steps=168, seconds=1.2
+  epoch 3/10, steps=252, seconds=1.6
+  epoch 4/10, steps=336, seconds=2.0
+  epoch 5/10, steps=420, seconds=2.5
+  epoch 6/10, steps=504, seconds=2.9
+  epoch 7/10, steps=588, seconds=3.4
+  epoch 8/10, steps=672, seconds=3.9
+  epoch 9/10, steps=756, seconds=4.3
+  epoch 10/10, steps=840, seconds=4.7
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__separate_split__eps0p1__split4, verified_total_eps=0.09989952368650037, seconds=4.8
+TRAIN uci__mlp__reuse__eps0p1__split4, n_train=24000, sigma=11.474609375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.8
+  epoch 2/10, steps=186, seconds=1.4
+  epoch 3/10, steps=279, seconds=2.2
+  epoch 4/10, steps=372, seconds=2.9
+  epoch 5/10, steps=465, seconds=3.5
+  epoch 6/10, steps=558, seconds=4.2
+  epoch 7/10, steps=651, seconds=4.9
+  epoch 8/10, steps=744, seconds=5.6
+  epoch 9/10, steps=837, seconds=6.3
+  epoch 10/10, steps=930, seconds=7.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__reuse__eps0p1__split4, verified_total_eps=0.09989718867763514, seconds=7.3
+TRAIN uci__mlp__no_calib__eps1p0__split4, n_train=24000, sigma=1.456451416015625
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.8
+  epoch 2/10, steps=186, seconds=1.5
+  epoch 3/10, steps=279, seconds=2.3
+  epoch 4/10, steps=372, seconds=3.0
+  epoch 5/10, steps=465, seconds=3.7
+  epoch 6/10, steps=558, seconds=4.5
+  epoch 7/10, steps=651, seconds=5.2
+  epoch 8/10, steps=744, seconds=6.0
+  epoch 9/10, steps=837, seconds=6.8
+  epoch 10/10, steps=930, seconds=7.6
+SAVED uci__mlp__no_calib__eps1p0__split4, verified_total_eps=0.9998849451532749, seconds=7.8
+TRAIN uci__mlp__separate_split__eps1p0__split4, n_train=21600, sigma=1.5203094482421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.6
+  epoch 2/10, steps=168, seconds=1.3
+  epoch 3/10, steps=252, seconds=1.9
+  epoch 4/10, steps=336, seconds=2.5
+  epoch 5/10, steps=420, seconds=3.2
+  epoch 6/10, steps=504, seconds=3.9
+  epoch 7/10, steps=588, seconds=4.5
+  epoch 8/10, steps=672, seconds=5.1
+  epoch 9/10, steps=756, seconds=5.8
+  epoch 10/10, steps=840, seconds=6.5
+SAVED uci__mlp__separate_split__eps1p0__split4, verified_total_eps=0.9998551505872533, seconds=6.7
+TRAIN uci__mlp__reuse__eps1p0__split4, n_train=24000, sigma=1.511688232421875
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.5
+  epoch 3/10, steps=279, seconds=2.2
+  epoch 4/10, steps=372, seconds=2.9
+  epoch 5/10, steps=465, seconds=3.6
+  epoch 6/10, steps=558, seconds=4.3
+  epoch 7/10, steps=651, seconds=4.9
+  epoch 8/10, steps=744, seconds=5.6
+  epoch 9/10, steps=837, seconds=6.3
+  epoch 10/10, steps=930, seconds=7.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+SAVED uci__mlp__reuse__eps1p0__split4, verified_total_eps=0.9998790450962358, seconds=7.5
+TRAIN uci__mlp__no_calib__eps10p0__split4, n_train=24000, sigma=0.551300048828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.7
+  epoch 2/10, steps=186, seconds=1.5
+  epoch 3/10, steps=279, seconds=2.1
+  epoch 4/10, steps=372, seconds=2.9
+  epoch 5/10, steps=465, seconds=3.6
+  epoch 6/10, steps=558, seconds=4.3
+  epoch 7/10, steps=651, seconds=5.0
+  epoch 8/10, steps=744, seconds=5.7
+  epoch 9/10, steps=837, seconds=6.5
+  epoch 10/10, steps=930, seconds=7.3
+SAVED uci__mlp__no_calib__eps10p0__split4, verified_total_eps=9.997734932223127, seconds=7.9
+TRAIN uci__mlp__separate_split__eps10p0__split4, n_train=21600, sigma=0.5596923828125
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=84, seconds=0.7
+  epoch 2/10, steps=168, seconds=1.4
+  epoch 3/10, steps=252, seconds=2.0
+  epoch 4/10, steps=336, seconds=2.6
+  epoch 5/10, steps=420, seconds=3.2
+  epoch 6/10, steps=504, seconds=3.9
+  epoch 7/10, steps=588, seconds=4.6
+  epoch 8/10, steps=672, seconds=5.3
+  epoch 9/10, steps=756, seconds=6.0
+  epoch 10/10, steps=840, seconds=6.7
+SAVED uci__mlp__separate_split__eps10p0__split4, verified_total_eps=9.999145631854427, seconds=7.4
+TRAIN uci__mlp__reuse__eps10p0__split4, n_train=24000, sigma=0.5568695068359375
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=93, seconds=0.8
+  epoch 2/10, steps=186, seconds=1.5
+  epoch 3/10, steps=279, seconds=2.3
+  epoch 4/10, steps=372, seconds=2.9
+  epoch 5/10, steps=465, seconds=3.6
+  epoch 6/10, steps=558, seconds=4.3
+  epoch 7/10, steps=651, seconds=5.1
+  epoch 8/10, steps=744, seconds=5.8
+  epoch 9/10, steps=837, seconds=6.5
+  epoch 10/10, steps=930, seconds=7.2
+SAVED uci__mlp__reuse__eps10p0__split4, verified_total_eps=9.997809496448848, seconds=9.1
+{'trained': 80, 'skipped': 20}
+common.validate_runs('mlp'): PASSED (100 pairs)
+TRAIN gmsc__mlp__ablation_clip_only__epsNP__split0, n_train=120000, sigma=0.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.2
+  epoch 3/10, steps=702, seconds=6.4
+  epoch 4/10, steps=936, seconds=8.5
+  epoch 5/10, steps=1170, seconds=10.6
+  epoch 6/10, steps=1404, seconds=12.8
+  epoch 7/10, steps=1638, seconds=15.0
+  epoch 8/10, steps=1872, seconds=17.1
+  epoch 9/10, steps=2106, seconds=19.2
+  epoch 10/10, steps=2340, seconds=21.1
+SAVED gmsc__mlp__ablation_clip_only__epsNP__split0, verified_total_eps=None, seconds=21.1
+TRAIN gmsc__mlp__ablation_clip_only__epsNP__split1, n_train=120000, sigma=0.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.4
+  epoch 3/10, steps=702, seconds=6.4
+  epoch 4/10, steps=936, seconds=8.6
+  epoch 5/10, steps=1170, seconds=10.7
+  epoch 6/10, steps=1404, seconds=12.8
+  epoch 7/10, steps=1638, seconds=15.0
+  epoch 8/10, steps=1872, seconds=17.1
+  epoch 9/10, steps=2106, seconds=19.2
+  epoch 10/10, steps=2340, seconds=21.1
+SAVED gmsc__mlp__ablation_clip_only__epsNP__split1, verified_total_eps=None, seconds=21.2
+TRAIN gmsc__mlp__ablation_clip_only__epsNP__split2, n_train=120000, sigma=0.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.0
+  epoch 2/10, steps=468, seconds=4.0
+  epoch 3/10, steps=702, seconds=6.0
+  epoch 4/10, steps=936, seconds=8.0
+  epoch 5/10, steps=1170, seconds=10.1
+  epoch 6/10, steps=1404, seconds=12.3
+  epoch 7/10, steps=1638, seconds=14.3
+  epoch 8/10, steps=1872, seconds=16.2
+  epoch 9/10, steps=2106, seconds=18.4
+  epoch 10/10, steps=2340, seconds=20.4
+SAVED gmsc__mlp__ablation_clip_only__epsNP__split2, verified_total_eps=None, seconds=20.4
+TRAIN gmsc__mlp__ablation_clip_only__epsNP__split3, n_train=120000, sigma=0.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.2
+  epoch 2/10, steps=468, seconds=4.3
+  epoch 3/10, steps=702, seconds=6.3
+  epoch 4/10, steps=936, seconds=8.4
+  epoch 5/10, steps=1170, seconds=10.6
+  epoch 6/10, steps=1404, seconds=12.6
+  epoch 7/10, steps=1638, seconds=14.7
+  epoch 8/10, steps=1872, seconds=16.7
+  epoch 9/10, steps=2106, seconds=18.7
+  epoch 10/10, steps=2340, seconds=20.8
+SAVED gmsc__mlp__ablation_clip_only__epsNP__split3, verified_total_eps=None, seconds=20.9
+TRAIN gmsc__mlp__ablation_clip_only__epsNP__split4, n_train=120000, sigma=0.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\privacy_engine.py:95: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch 1/10, steps=234, seconds=2.1
+  epoch 2/10, steps=468, seconds=4.2
+  epoch 3/10, steps=702, seconds=6.3
+  epoch 4/10, steps=936, seconds=8.6
+  epoch 5/10, steps=1170, seconds=10.7
+  epoch 6/10, steps=1404, seconds=13.0
+  epoch 7/10, steps=1638, seconds=15.1
+  epoch 8/10, steps=1872, seconds=17.1
+  epoch 9/10, steps=2106, seconds=19.2
+  epoch 10/10, steps=2340, seconds=21.5
+SAVED gmsc__mlp__ablation_clip_only__epsNP__split4, verified_total_eps=None, seconds=21.5
+LR diagnosis deferred: waiting for 100 pairs from Author 2.
+READY: 100 MLP runs validated; 5 clipping-only runs; tables, figures and diagnosis_summary.json saved.
