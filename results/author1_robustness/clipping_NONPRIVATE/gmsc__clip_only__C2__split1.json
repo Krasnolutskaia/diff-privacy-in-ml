@@ -1,0 +1,28 @@
+{
+  "dataset": "gmsc",
+  "split_id": 1,
+  "mode": "clip_only",
+  "C": 2.0,
+  "sigma": 0.0,
+  "noise_std_on_sum": 0.0,
+  "noise_seed": 2167684406029244342,
+  "target_epsilon": null,
+  "verified_total_eps": null,
+  "privacy_status": "NONPRIVATE public-data diagnostic; gradient statistics are NOT DP",
+  "q_model": 0.004266666666666667,
+  "steps_model": 2340,
+  "initialization_seed": 43,
+  "sampler_seed": 10043,
+  "normalization": "expected Poisson batch size",
+  "common_sha256": "c0ba0f37398345546ba68e673a0f5208e05cce610ed6c6e3d521e6e2e521c657",
+  "actual_history": [
+    [
+      0.0,
+      0.004266666666666667,
+      2340
+    ]
+  ],
+  "device": "cuda",
+  "elapsed_seconds": 25.206124700001965,
+  "batched_models": 1
+}

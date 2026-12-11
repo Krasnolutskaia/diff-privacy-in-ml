@@ -1,0 +1,41 @@
+{
+  "private_models": 900,
+  "new_fits": 810,
+  "repeat_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "fixed_initialization": "CPU MLP initialized with SPLIT_SEEDS[split]",
+  "fixed_sampler": "Poisson q=B/n; CPU generator SPLIT_SEEDS[split]+10000",
+  "noise_seeds": "SHA256(dataset|strategy|epsilon|split|repeat), first 8 bytes little endian mod (2**63-1)",
+  "repeat_0": "Original models reused, mixed CPU/CUDA default RNG; explicit noise generator in repeats 1..9",
+  "privacy": "Budgets apply separately to a single training/calibration pipeline, NOT jointly to the entire study. Full-data predictions, test diagnostics and gradient statistics on public research data are NONPRIVATE releases.",
+  "common_sha256": "c0ba0f37398345546ba68e673a0f5208e05cce610ed6c6e3d521e6e2e521c657",
+  "python": "3.11.15",
+  "torch": "2.3.1+cu121",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "pyarrow": "16.1.0",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "torch": "2.3.1+cu121",
+    "opacus": "1.5.2",
+    "matplotlib": "3.9.0"
+  },
+  "device": "cuda",
+  "processed_sha256": {
+    "gmsc_features.parquet": "32ecad89226c3a6c8d912e804c4a737fdbcb84c92141ac98b5c8bb9d69e12af4",
+    "gmsc_splits.parquet": "bdd505086061cc599ea2932656f47583f923c84c65c4e8588f7194da74464fb3",
+    "uci_features.parquet": "db156cdc92994b6c4a14450c4b41300698834b7f3d2b53c196306518cb5d4d4d",
+    "uci_splits.parquet": "07e356f0c241103b30de7cb883ce636a5c3a001140af54fd17270b498c6d22dc"
+  }
+}

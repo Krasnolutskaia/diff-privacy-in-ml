@@ -1,0 +1,15 @@
+{
+  "run_id": "gmsc__lr__separate_split__eps1p0__split0",
+  "check": "Saved LR logits -> original Author 2 calibrator -> threshold -> test cost; no LR retraining",
+  "passed": true,
+  "calibration_role": "train_cal",
+  "calibration_rows": 12000,
+  "test_rows": 30000,
+  "calibration_and_test_disjoint": true,
+  "a_hat": 1.0,
+  "b_hat": 0.20000000000000018,
+  "FN": 585,
+  "FP": 5719,
+  "Cost": 11569,
+  "z_threshold": -2.502585092994046
+}

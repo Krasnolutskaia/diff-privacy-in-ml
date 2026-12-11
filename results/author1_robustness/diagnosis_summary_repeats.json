@@ -1,0 +1,64 @@
+{
+  "gmsc": {
+    "mlp": {
+      "0p1": {
+        "target_epsilon": 0.1,
+        "mean_slope_a": 0.13113997646059064,
+        "mean_intercept_b": -3.933493354181603,
+        "trigger_2param": true,
+        "original_trigger_2param": true,
+        "fraction_individual_triggers": 1.0,
+        "n": 50
+      },
+      "1p0": {
+        "target_epsilon": 1.0,
+        "mean_slope_a": 0.5283817645028932,
+        "mean_intercept_b": -2.886614754741168,
+        "trigger_2param": true,
+        "original_trigger_2param": true,
+        "fraction_individual_triggers": 1.0,
+        "n": 50
+      },
+      "10p0": {
+        "target_epsilon": 10.0,
+        "mean_slope_a": 0.8536566101562855,
+        "mean_intercept_b": -2.21251302552251,
+        "trigger_2param": false,
+        "original_trigger_2param": true,
+        "fraction_individual_triggers": 0.42,
+        "n": 50
+      }
+    }
+  },
+  "uci": {
+    "mlp": {
+      "0p1": {
+        "target_epsilon": 0.1,
+        "mean_slope_a": 0.040456657815284916,
+        "mean_intercept_b": -2.1663461015240006,
+        "trigger_2param": true,
+        "original_trigger_2param": true,
+        "fraction_individual_triggers": 1.0,
+        "n": 50
+      },
+      "1p0": {
+        "target_epsilon": 1.0,
+        "mean_slope_a": 0.2859511301780388,
+        "mean_intercept_b": -2.1251976421955248,
+        "trigger_2param": true,
+        "original_trigger_2param": true,
+        "fraction_individual_triggers": 1.0,
+        "n": 50
+      },
+      "10p0": {
+        "target_epsilon": 10.0,
+        "mean_slope_a": 0.7481536275243873,
+        "mean_intercept_b": -1.7235168501842366,
+        "trigger_2param": true,
+        "original_trigger_2param": true,
+        "fraction_individual_triggers": 0.98,
+        "n": 50
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+dataset,target_epsilon,mean_slope_a,original_trigger_2param,trigger_2param,fraction_individual_triggers
+gmsc,0.1,0.13113997646059064,True,True,1.0
+gmsc,1.0,0.5283817645028932,True,True,1.0
+gmsc,10.0,0.8536566101562855,True,False,0.42
+uci,0.1,0.040456657815284916,True,True,1.0
+uci,1.0,0.2859511301780388,True,True,1.0
+uci,10.0,0.7481536275243873,True,True,0.98

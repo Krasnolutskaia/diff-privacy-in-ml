@@ -1,0 +1,75 @@
+WAITING private=414/900 clipping=27/45
+WAITING private=423/900 clipping=28/45
+WAITING private=450/900 clipping=29/45
+WAITING private=468/900 clipping=30/45
+WAITING private=488/900 clipping=31/45
+WAITING private=511/900 clipping=32/45
+WAITING private=522/900 clipping=33/45
+WAITING private=549/900 clipping=34/45
+WAITING private=585/900 clipping=35/45
+WAITING private=594/900 clipping=36/45
+WAITING private=621/900 clipping=37/45
+WAITING private=639/900 clipping=38/45
+WAITING private=666/900 clipping=39/45
+WAITING private=684/900 clipping=40/45
+WAITING private=702/900 clipping=41/45
+WAITING private=729/900 clipping=42/45
+WAITING private=765/900 clipping=43/45
+WAITING private=792/900 clipping=44/45
+WAITING private=807/900 clipping=45/45
+WAITING private=819/900 clipping=45/45
+WAITING private=828/900 clipping=45/45
+WAITING private=837/900 clipping=45/45
+WAITING private=846/900 clipping=45/45
+WAITING private=855/900 clipping=45/45
+WAITING private=864/900 clipping=45/45
+WAITING private=873/900 clipping=45/45
+WAITING private=882/900 clipping=45/45
+WAITING private=891/900 clipping=45/45
+ALL FITS PRESENT; executing notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+CELL 2 COMPLETED execution_count=1
+CELL 2: Device: cuda
+NVIDIA GeForce RTX 4060 Laptop GPU
+Frozen common.py: c0ba0f37398345546ba68e673a0f5208e05cce610ed6c6e3d521e6e2e521c657
+CELL 4: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+CELL 4: SELF TEST PASSED (cpu): individual gradients, noise, clipping, Adam, empty batches
+CELL 4 COMPLETED execution_count=2
+CELL 6 COMPLETED execution_count=3
+CELL 8 COMPLETED execution_count=4
+CELL 4: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+CELL 4: SELF TEST PASSED (cuda): individual gradients, noise, clipping, Adam, empty batches
+CELL 6: All 900 private models are present.
+CELL 8: All 45 clipping controls are present.
+CELL 10: VALIDATED repeat 0: 100 pairs (90 DP + 10 NP references)
+CELL 10: VALIDATED repeat 1: 100 pairs (90 DP + 10 NP references)
+CELL 10: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CELL 10: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CELL 10: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CELL 10: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CELL 10: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CELL 10: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CELL 10: C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CELL 10: VALIDATED repeat 2: 100 pairs (90 DP + 10 NP references)
+CELL 10: VALIDATED repeat 3: 100 pairs (90 DP + 10 NP references)
+CELL 10: VALIDATED repeat 4: 100 pairs (90 DP + 10 NP references)
+CELL 10: VALIDATED repeat 5: 100 pairs (90 DP + 10 NP references)
+CELL 10: VALIDATED repeat 6: 100 pairs (90 DP + 10 NP references)
+CELL 10: VALIDATED repeat 7: 100 pairs (90 DP + 10 NP references)
+CELL 10: VALIDATED repeat 8: 100 pairs (90 DP + 10 NP references)
+CELL 10: VALIDATED repeat 9: 100 pairs (90 DP + 10 NP references)
+CELL 10: ALL CHECKS PASSED: 900 private models, 45 clipping controls
+CELL 10 COMPLETED execution_count=5
+CELL 11 COMPLETED execution_count=6
+NOTEBOOK EXECUTED SUCCESSFULLY; ALL CELLS PASSED

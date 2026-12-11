@@ -1,0 +1,42 @@
+{
+  "dataset": "uci",
+  "model": "mlp",
+  "strategy": "no_calib",
+  "split_id": 3,
+  "target_epsilon": 0.1,
+  "delta": 1e-05,
+  "sigma_model": 11.1004638671875,
+  "sigma_cal": null,
+  "q_model": 0.010666666666666666,
+  "steps_model": 930,
+  "verified_total_eps": 0.09989858307921569,
+  "budget_source_run_id": "uci__mlp__no_calib__eps0p1__split0",
+  "budget_source_sha256": "4447a1091e5327804b8140cc2fa533aeba098a87fd60cd656a5b6c85786a8837",
+  "eps_model": 0.09989858307921569,
+  "eps_cal": 0.0,
+  "repeat_id": 8,
+  "noise_seed": 6134360175968205252,
+  "initialization_seed": 45,
+  "sampler_seed": 10045,
+  "max_grad_norm": 1.0,
+  "epochs": 10,
+  "batch_size": 256,
+  "n_train": 24000,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "torch_version": "2.3.1+cu121",
+  "cuda_version": "12.1",
+  "common_sha256": "c0ba0f37398345546ba68e673a0f5208e05cce610ed6c6e3d521e6e2e521c657",
+  "calibration_budget_reserved": false,
+  "training_implementation": "independent model axis; verified against stock Opacus",
+  "actual_history": [
+    [
+      11.1004638671875,
+      0.010666666666666666,
+      930
+    ]
+  ],
+  "device": "cuda",
+  "elapsed_seconds": 9.524173200006771,
+  "batched_models": 9
+}

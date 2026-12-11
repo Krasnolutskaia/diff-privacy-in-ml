@@ -1,0 +1,12 @@
+{
+  "private_models": 900,
+  "new_private_fits": 810,
+  "repeat_directories_validated": 10,
+  "pairs_per_repeat": 100,
+  "clipping_fits": 45,
+  "distinct_noise_seeds": 810,
+  "unique_prv_histories_checked": 18,
+  "common_unchanged": true,
+  "original_files_hash_verified": 416,
+  "note": "10 NP files in each repeat directory are shared references, not extra independent NP fits"
+}

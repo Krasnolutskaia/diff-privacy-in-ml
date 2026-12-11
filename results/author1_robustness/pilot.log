@@ -1,0 +1,9 @@
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN uci__mlp__no_calib__eps1p0__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=1.45645
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=93, seconds=1.6
+  epoch=5/10, models=9, steps=465, seconds=5.4
+  epoch=10/10, models=9, steps=930, seconds=10.9
+SAVED 9 models / uci__mlp__no_calib__eps1p0__split0

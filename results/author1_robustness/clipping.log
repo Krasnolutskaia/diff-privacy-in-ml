@@ -1,0 +1,279 @@
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CLIPPING gmsc__unclipped_expected_batch__C1e+20__split0, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=3.2
+  epoch=5/10, models=1, steps=1170, seconds=15.1
+  epoch=10/10, models=1, steps=2340, seconds=29.0
+CLIPPING gmsc__clip_only__C0.5__split0, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.7
+  epoch=5/10, models=1, steps=1170, seconds=13.5
+  epoch=10/10, models=1, steps=2340, seconds=28.1
+CLIPPING gmsc__dp__C0.5__split0, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.8
+  epoch=5/10, models=1, steps=1170, seconds=13.9
+  epoch=10/10, models=1, steps=2340, seconds=28.1
+CLIPPING gmsc__clip_only__C1__split0, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.8
+  epoch=5/10, models=1, steps=1170, seconds=13.7
+  epoch=10/10, models=1, steps=2340, seconds=27.9
+CLIPPING gmsc__dp__C1__split0, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.7
+  epoch=5/10, models=1, steps=1170, seconds=13.6
+  epoch=10/10, models=1, steps=2340, seconds=28.3
+CLIPPING gmsc__clip_only__C2__split0, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.9
+  epoch=5/10, models=1, steps=1170, seconds=13.6
+  epoch=10/10, models=1, steps=2340, seconds=26.6
+CLIPPING gmsc__dp__C2__split0, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.8
+  epoch=5/10, models=1, steps=1170, seconds=14.2
+  epoch=10/10, models=1, steps=2340, seconds=28.7
+CLIPPING gmsc__clip_only__C5__split0, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=3.0
+  epoch=5/10, models=1, steps=1170, seconds=15.0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+CLIPPING gmsc__clip_only__C5__split0, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.6
+  epoch=5/10, models=1, steps=1170, seconds=12.2
+  epoch=10/10, models=1, steps=2340, seconds=23.7
+CLIPPING gmsc__dp__C5__split0, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.6
+  epoch=5/10, models=1, steps=1170, seconds=17.8
+  epoch=10/10, models=1, steps=2340, seconds=28.3
+CLIPPING gmsc__unclipped_expected_batch__C1e+20__split1, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.0
+  epoch=5/10, models=1, steps=1170, seconds=9.5
+  epoch=10/10, models=1, steps=2340, seconds=24.0
+CLIPPING gmsc__clip_only__C0.5__split1, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=3.8
+  epoch=5/10, models=1, steps=1170, seconds=11.4
+  epoch=10/10, models=1, steps=2340, seconds=22.1
+CLIPPING gmsc__dp__C0.5__split1, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=1.9
+  epoch=5/10, models=1, steps=1170, seconds=13.4
+  epoch=10/10, models=1, steps=2340, seconds=26.9
+CLIPPING gmsc__clip_only__C1__split1, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.0
+  epoch=5/10, models=1, steps=1170, seconds=10.6
+  epoch=10/10, models=1, steps=2340, seconds=20.6
+CLIPPING gmsc__dp__C1__split1, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.0
+  epoch=5/10, models=1, steps=1170, seconds=10.3
+  epoch=10/10, models=1, steps=2340, seconds=20.9
+CLIPPING gmsc__clip_only__C2__split1, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=9.9
+  epoch=10/10, models=1, steps=2340, seconds=25.1
+CLIPPING gmsc__dp__C2__split1, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=3.3
+  epoch=5/10, models=1, steps=1170, seconds=11.9
+  epoch=10/10, models=1, steps=2340, seconds=22.3
+CLIPPING gmsc__clip_only__C5__split1, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=15.0
+  epoch=10/10, models=1, steps=2340, seconds=26.8
+CLIPPING gmsc__dp__C5__split1, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.3
+  epoch=5/10, models=1, steps=1170, seconds=10.7
+  epoch=10/10, models=1, steps=2340, seconds=25.6
+CLIPPING gmsc__unclipped_expected_batch__C1e+20__split2, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=4.1
+  epoch=5/10, models=1, steps=1170, seconds=12.4
+  epoch=10/10, models=1, steps=2340, seconds=28.6
+CLIPPING gmsc__clip_only__C0.5__split2, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.4
+  epoch=5/10, models=1, steps=1170, seconds=10.6
+  epoch=10/10, models=1, steps=2340, seconds=27.5
+CLIPPING gmsc__dp__C0.5__split2, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=10.4
+  epoch=10/10, models=1, steps=2340, seconds=21.3
+CLIPPING gmsc__clip_only__C1__split2, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.0
+  epoch=5/10, models=1, steps=1170, seconds=10.3
+  epoch=10/10, models=1, steps=2340, seconds=20.5
+CLIPPING gmsc__dp__C1__split2, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=10.6
+  epoch=10/10, models=1, steps=2340, seconds=23.3
+CLIPPING gmsc__clip_only__C2__split2, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=7.2
+  epoch=5/10, models=1, steps=1170, seconds=17.4
+  epoch=10/10, models=1, steps=2340, seconds=27.9
+CLIPPING gmsc__dp__C2__split2, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.2
+  epoch=5/10, models=1, steps=1170, seconds=19.4
+  epoch=10/10, models=1, steps=2340, seconds=30.8
+CLIPPING gmsc__clip_only__C5__split2, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=19.7
+  epoch=10/10, models=1, steps=2340, seconds=35.9
+CLIPPING gmsc__dp__C5__split2, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=5.6
+  epoch=5/10, models=1, steps=1170, seconds=14.2
+  epoch=10/10, models=1, steps=2340, seconds=34.1
+CLIPPING gmsc__unclipped_expected_batch__C1e+20__split3, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=12.1
+  epoch=10/10, models=1, steps=2340, seconds=29.5
+CLIPPING gmsc__clip_only__C0.5__split3, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=19.5
+  epoch=10/10, models=1, steps=2340, seconds=29.9
+CLIPPING gmsc__dp__C0.5__split3, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=3.7
+  epoch=5/10, models=1, steps=1170, seconds=18.8
+  epoch=10/10, models=1, steps=2340, seconds=37.8
+CLIPPING gmsc__clip_only__C1__split3, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.9
+  epoch=5/10, models=1, steps=1170, seconds=11.3
+  epoch=10/10, models=1, steps=2340, seconds=30.0
+CLIPPING gmsc__dp__C1__split3, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=14.2
+  epoch=10/10, models=1, steps=2340, seconds=30.5
+CLIPPING gmsc__clip_only__C2__split3, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=18.6
+  epoch=10/10, models=1, steps=2340, seconds=28.7
+CLIPPING gmsc__dp__C2__split3, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=4.6
+  epoch=5/10, models=1, steps=1170, seconds=19.8
+  epoch=10/10, models=1, steps=2340, seconds=36.4
+CLIPPING gmsc__clip_only__C5__split3, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=4.3
+  epoch=5/10, models=1, steps=1170, seconds=12.5
+  epoch=10/10, models=1, steps=2340, seconds=22.6
+CLIPPING gmsc__dp__C5__split3, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.2
+  epoch=5/10, models=1, steps=1170, seconds=11.0
+  epoch=10/10, models=1, steps=2340, seconds=29.1
+CLIPPING gmsc__unclipped_expected_batch__C1e+20__split4, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=3.6
+  epoch=5/10, models=1, steps=1170, seconds=11.7
+  epoch=10/10, models=1, steps=2340, seconds=31.4
+CLIPPING gmsc__clip_only__C0.5__split4, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.0
+  epoch=5/10, models=1, steps=1170, seconds=13.7
+  epoch=10/10, models=1, steps=2340, seconds=29.9
+CLIPPING gmsc__dp__C0.5__split4, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=10.6
+  epoch=10/10, models=1, steps=2340, seconds=21.5
+CLIPPING gmsc__clip_only__C1__split4, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.1
+  epoch=5/10, models=1, steps=1170, seconds=15.4
+  epoch=10/10, models=1, steps=2340, seconds=29.9
+CLIPPING gmsc__dp__C1__split4, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.2
+  epoch=5/10, models=1, steps=1170, seconds=19.7
+  epoch=10/10, models=1, steps=2340, seconds=32.0
+CLIPPING gmsc__clip_only__C2__split4, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=7.2
+  epoch=5/10, models=1, steps=1170, seconds=17.9
+  epoch=10/10, models=1, steps=2340, seconds=28.2
+CLIPPING gmsc__dp__C2__split4, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.0
+  epoch=5/10, models=1, steps=1170, seconds=12.2
+  epoch=10/10, models=1, steps=2340, seconds=24.1
+CLIPPING gmsc__clip_only__C5__split4, sigma=0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.5
+  epoch=5/10, models=1, steps=1170, seconds=12.4
+  epoch=10/10, models=1, steps=2340, seconds=24.1
+CLIPPING gmsc__dp__C5__split4, sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=1, steps=234, seconds=2.4
+  epoch=5/10, models=1, steps=1170, seconds=13.1
+  epoch=10/10, models=1, steps=2340, seconds=35.6

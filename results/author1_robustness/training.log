@@ -1,0 +1,163 @@
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__no_calib__eps0p1__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=8.34839
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=3.3
+  epoch=5/10, models=9, steps=1170, seconds=15.0
+  epoch=10/10, models=9, steps=2340, seconds=31.0
+SAVED 9 models / gmsc__mlp__no_calib__eps0p1__split0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__separate_split__eps0p1__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=8.78479
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=210, seconds=3.0
+  epoch=5/10, models=9, steps=1050, seconds=12.5
+  epoch=10/10, models=9, steps=2100, seconds=25.2
+SAVED 9 models / gmsc__mlp__separate_split__eps0p1__split0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__reuse__eps0p1__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=8.60657
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=2.8
+  epoch=5/10, models=9, steps=1170, seconds=13.7
+  epoch=10/10, models=9, steps=2340, seconds=27.2
+SAVED 9 models / gmsc__mlp__reuse__eps0p1__split0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__no_calib__eps1p0__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=2.8
+  epoch=5/10, models=9, steps=1170, seconds=14.5
+  epoch=10/10, models=9, steps=2340, seconds=28.5
+SAVED 9 models / gmsc__mlp__no_calib__eps1p0__split0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__separate_split__eps1p0__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=1.18721
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=210, seconds=2.8
+  epoch=5/10, models=9, steps=1050, seconds=13.1
+  epoch=10/10, models=9, steps=2100, seconds=25.5
+SAVED 9 models / gmsc__mlp__separate_split__eps1p0__split0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__reuse__eps1p0__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=1.18111
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=3.0
+  epoch=5/10, models=9, steps=1170, seconds=13.7
+  epoch=10/10, models=9, steps=2340, seconds=28.0
+SAVED 9 models / gmsc__mlp__reuse__eps1p0__split0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__no_calib__eps10p0__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=0.515213
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=3.1
+  epoch=5/10, models=9, steps=1170, seconds=14.2
+  epoch=10/10, models=9, steps=2340, seconds=29.0
+SAVED 9 models / gmsc__mlp__no_calib__eps10p0__split0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__separate_split__eps10p0__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=0.521469
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=210, seconds=3.1
+  epoch=5/10, models=9, steps=1050, seconds=14.9
+  epoch=10/10, models=9, steps=2100, seconds=28.4
+SAVED 9 models / gmsc__mlp__separate_split__eps10p0__split0
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\opacus\accountants\analysis\rdp.py:332: UserWarning: Optimal order is the largest alpha. Please consider expanding the range of alphas to get a tighter privacy bound.
+  warnings.warn(
+TRAIN gmsc__mlp__reuse__eps10p0__split0, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=0.51918
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=3.1
+  epoch=5/10, models=9, steps=1170, seconds=14.2
+  epoch=10/10, models=9, steps=2340, seconds=29.5
+SAVED 9 models / gmsc__mlp__reuse__eps10p0__split0
+TRAIN gmsc__mlp__no_calib__eps0p1__split1, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=8.34839
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=3.5
+  epoch=5/10, models=9, steps=1170, seconds=15.1
+  epoch=10/10, models=9, steps=2340, seconds=30.2
+SAVED 9 models / gmsc__mlp__no_calib__eps0p1__split1
+TRAIN gmsc__mlp__separate_split__eps0p1__split1, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=8.78479
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=210, seconds=2.7
+  epoch=5/10, models=9, steps=1050, seconds=13.1
+  epoch=10/10, models=9, steps=2100, seconds=25.0
+SAVED 9 models / gmsc__mlp__separate_split__eps0p1__split1
+TRAIN gmsc__mlp__reuse__eps0p1__split1, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=8.60657
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=2.8
+  epoch=5/10, models=9, steps=1170, seconds=14.6
+  epoch=10/10, models=9, steps=2340, seconds=29.5
+SAVED 9 models / gmsc__mlp__reuse__eps0p1__split1
+TRAIN gmsc__mlp__no_calib__eps1p0__split1, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=1.14647
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=3.4
+  epoch=5/10, models=9, steps=1170, seconds=16.7
+  epoch=10/10, models=9, steps=2340, seconds=32.6
+SAVED 9 models / gmsc__mlp__no_calib__eps1p0__split1
+TRAIN gmsc__mlp__separate_split__eps1p0__split1, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=1.18721
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=210, seconds=2.8
+  epoch=5/10, models=9, steps=1050, seconds=13.4
+  epoch=10/10, models=9, steps=2100, seconds=36.5
+SAVED 9 models / gmsc__mlp__separate_split__eps1p0__split1
+TRAIN gmsc__mlp__reuse__eps1p0__split1, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=1.18111
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=2.7
+  epoch=5/10, models=9, steps=1170, seconds=12.1
+  epoch=10/10, models=9, steps=2340, seconds=35.6
+SAVED 9 models / gmsc__mlp__reuse__eps1p0__split1
+TRAIN gmsc__mlp__no_calib__eps10p0__split1, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=0.515213
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=2.8
+  epoch=5/10, models=9, steps=1170, seconds=12.5
+  epoch=10/10, models=9, steps=2340, seconds=36.2
+SAVED 9 models / gmsc__mlp__no_calib__eps10p0__split1
+TRAIN gmsc__mlp__separate_split__eps10p0__split1, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=0.521469
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=210, seconds=2.5
+  epoch=5/10, models=9, steps=1050, seconds=11.3
+  epoch=10/10, models=9, steps=2100, seconds=22.3
+SAVED 9 models / gmsc__mlp__separate_split__eps10p0__split1
+TRAIN gmsc__mlp__reuse__eps10p0__split1, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=0.51918
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=2.8
+  epoch=5/10, models=9, steps=1170, seconds=12.6
+  epoch=10/10, models=9, steps=2340, seconds=36.4
+SAVED 9 models / gmsc__mlp__reuse__eps10p0__split1
+TRAIN gmsc__mlp__no_calib__eps0p1__split2, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=8.34839
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=2.7
+  epoch=5/10, models=9, steps=1170, seconds=13.1
+  epoch=10/10, models=9, steps=2340, seconds=37.1
+SAVED 9 models / gmsc__mlp__no_calib__eps0p1__split2
+TRAIN gmsc__mlp__separate_split__eps0p1__split2, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=8.78479
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=210, seconds=2.4
+  epoch=5/10, models=9, steps=1050, seconds=11.3
+  epoch=10/10, models=9, steps=2100, seconds=34.1
+SAVED 9 models / gmsc__mlp__separate_split__eps0p1__split2
+TRAIN gmsc__mlp__reuse__eps0p1__split2, repeats=[1, 2, 3, 4, 5, 6, 7, 8, 9], sigma=8.60657
+C:\Users\User\Documents\GitHub\diff-privacy-in-ml\venv\Lib\site-packages\torch\nn\modules\module.py:1373: UserWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.
+  warnings.warn("Using a non-full backward hook when the forward contains multiple autograd Nodes "
+  epoch=1/10, models=9, steps=234, seconds=13.5
+  epoch=5/10, models=9, steps=1170, seconds=23.7

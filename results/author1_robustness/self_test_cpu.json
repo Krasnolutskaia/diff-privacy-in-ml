@@ -1,0 +1,121 @@
+{
+  "device": "cpu",
+  "torch": "2.3.1+cu121",
+  "checks": [
+    {
+      "sigma": 0.0,
+      "C": 0.5,
+      "models": 2,
+      "batch": 7,
+      "equivalent": true
+    },
+    {
+      "sigma": 0.0,
+      "C": 0.5,
+      "models": 2,
+      "batch": 5,
+      "equivalent": true
+    },
+    {
+      "sigma": 0.0,
+      "C": 0.5,
+      "models": 2,
+      "batch": 0,
+      "equivalent": true
+    },
+    {
+      "sigma": 0.0,
+      "C": 0.5,
+      "models": 2,
+      "batch": 9,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 1.0,
+      "models": 2,
+      "batch": 7,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 1.0,
+      "models": 2,
+      "batch": 5,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 1.0,
+      "models": 2,
+      "batch": 0,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 1.0,
+      "models": 2,
+      "batch": 9,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 5.0,
+      "models": 2,
+      "batch": 7,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 5.0,
+      "models": 2,
+      "batch": 5,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 5.0,
+      "models": 2,
+      "batch": 0,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 5.0,
+      "models": 2,
+      "batch": 9,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 1.0,
+      "models": 9,
+      "batch": 7,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 1.0,
+      "models": 9,
+      "batch": 5,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 1.0,
+      "models": 9,
+      "batch": 0,
+      "equivalent": true
+    },
+    {
+      "sigma": 1.7,
+      "C": 1.0,
+      "models": 9,
+      "batch": 9,
+      "equivalent": true
+    }
+  ],
+  "autograd_check": true,
+  "gradient_aggregation_check": true,
+  "common_unchanged": true
+}
