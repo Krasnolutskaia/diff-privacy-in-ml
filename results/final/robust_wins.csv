@@ -1,0 +1,13 @@
+model,arm,regimes,wins_all_five
+lr,reuse_direct,18,0
+lr,reuse_direct_joint,18,0
+lr,reuse_shift,18,0
+lr,split_direct,18,0
+lr,split_direct_joint,18,0
+lr,split_shift,18,0
+mlp,reuse_direct,18,12
+mlp,reuse_direct_joint,18,11
+mlp,reuse_shift,18,11
+mlp,split_direct,18,12
+mlp,split_direct_joint,18,11
+mlp,split_shift,18,12
